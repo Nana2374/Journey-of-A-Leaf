@@ -209,6 +209,9 @@
         },
         {
             "m_Id": "37906e62bea94142af069aa3b2e05ee1"
+        },
+        {
+            "m_Id": "89ff8aac388949cda917fcd84d57baf2"
         }
     ],
     "m_GroupDatas": [
@@ -1117,6 +1120,9 @@
             },
             {
                 "m_Id": "69fabda4366c4defab3f05b41d4aaa92"
+            },
+            {
+                "m_Id": "89ff8aac388949cda917fcd84d57baf2"
             }
         ]
     },
@@ -3976,7 +3982,7 @@
     "m_Title": "Fragment stage",
     "m_Position": {
         "x": 5344.80078125,
-        "y": 899.2000732421875
+        "y": 899.2000122070313
     }
 }
 
@@ -4505,6 +4511,36 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.ColorRGBMaterialSlot",
+    "m_ObjectId": "7e170196bd8e4ea0965064ed7609c800",
+    "m_Id": 0,
+    "m_DisplayName": "Specular Color",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Specular",
+    "m_StageCapability": 2,
+    "m_Value": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+    },
+    "m_DefaultValue": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "m_Labels": [],
+    "m_ColorMode": 0,
+    "m_DefaultColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
+    }
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicValueMaterialSlot",
     "m_ObjectId": "81754b7220f94e4ca773e7710bff08f0",
     "m_Id": 1,
@@ -4652,6 +4688,40 @@
         "y": 0.0
     },
     "m_Labels": []
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.BlockNode",
+    "m_ObjectId": "89ff8aac388949cda917fcd84d57baf2",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "SurfaceDescription.Specular",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "7e170196bd8e4ea0965064ed7609c800"
+        }
+    ],
+    "synonyms": [],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_SerializedDescriptor": "SurfaceDescription.Specular"
 }
 
 {
@@ -5144,7 +5214,7 @@
     "m_ObjectId": "9dad07098c704bd6a51121548dc7a2c1",
     "m_Title": "B. Wind",
     "m_Position": {
-        "x": 568.7999267578125,
+        "x": 568.7998046875,
         "y": 48.80000686645508
     }
 }
@@ -6807,7 +6877,7 @@
     "m_ActiveSubTarget": {
         "m_Id": "8f32e0020cb9462280220acb8e07db7c"
     },
-    "m_AllowMaterialOverride": false,
+    "m_AllowMaterialOverride": true,
     "m_SurfaceType": 0,
     "m_ZTestMode": 4,
     "m_ZWriteControl": 0,
