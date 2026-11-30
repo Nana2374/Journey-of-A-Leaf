@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: MAT_Grass
-    second: {fileID: 2100000, guid: b1868847ec103c04cb2df5e2a7101a00, type: 2}
+    second: {fileID: 2100000, guid: 3aa2da5dcf371484eb441377631b06de, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
