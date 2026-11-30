@@ -61,7 +61,7 @@ Material:
     - _Surface: 0
     - _WindScale: 0.1
     - _WindSpeed: 0.2
-    - _WindStrength: 0.2
+    - _WindStrength: 0.1
     - _WorkflowMode: 1
     - _ZTest: 4
     - _ZWrite: 1
