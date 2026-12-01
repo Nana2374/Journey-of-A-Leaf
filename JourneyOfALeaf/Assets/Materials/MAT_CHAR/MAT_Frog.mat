@@ -102,11 +102,11 @@ Material:
     - _EnvironmentReflections: 1
     - _FadeEnd: 15
     - _FadeStart: 8
-    - _FibreTiling: 1510
+    - _FibreTiling: 15
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _Grain: 0.028
+    - _Grain: 0.101
     - _Metallic: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.005
@@ -115,7 +115,7 @@ Material:
     - _RimPower: 2.5
     - _RimStrength: 0.7
     - _RootDarken: 0.15
-    - _ShellLength: 0.019
+    - _ShellLength: 0.014
     - _Smoothness: 0
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1

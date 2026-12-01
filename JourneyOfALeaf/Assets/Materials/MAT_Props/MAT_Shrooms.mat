@@ -112,10 +112,10 @@ Material:
     - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _RimPower: 2.5
-    - _RimStrength: 0.7
+    - _RimPower: 1.76
+    - _RimStrength: 1.4
     - _RootDarken: 0.15
-    - _ShellLength: 0.12
+    - _ShellLength: 0.034
     - _Smoothness: 0
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1

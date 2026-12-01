@@ -102,7 +102,7 @@ Material:
     - _EnvironmentReflections: 1
     - _FadeEnd: 15
     - _FadeStart: 8
-    - _FibreTiling: 10
+    - _FibreTiling: 15
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
