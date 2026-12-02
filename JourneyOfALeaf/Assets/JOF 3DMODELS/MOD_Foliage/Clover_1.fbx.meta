@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: MAT_Flower_Leaf
-    second: {fileID: 2100000, guid: c9ab1db4763d98245add0233c58df0a9, type: 2}
+    second: {fileID: 2100000, guid: 4082d7278c15cec4f94459366f274107, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
