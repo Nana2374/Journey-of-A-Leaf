@@ -46,16 +46,16 @@ Material:
     m_Floats:
     - _AlphaClip: 1
     - _AlphaToMask: 1
-    - _BendRadius: 0
-    - _BendStrength: 0
+    - _BendRadius: 1
+    - _BendStrength: 0.5
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _CastShadows: 1
     - _Cull: 0
     - _DstBlend: 0
-    - _FlattenAmount: 0
+    - _FlattenAmount: 1
     - _HighlightRadius: 3
-    - _HighlightStrength: 2
+    - _HighlightStrength: 0
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
