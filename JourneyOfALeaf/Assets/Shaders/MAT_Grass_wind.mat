@@ -54,6 +54,8 @@ Material:
     - _Cull: 0
     - _DstBlend: 0
     - _FlattenAmount: 1
+    - _HighlightRadius: 3
+    - _HighlightStrength: 2
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
