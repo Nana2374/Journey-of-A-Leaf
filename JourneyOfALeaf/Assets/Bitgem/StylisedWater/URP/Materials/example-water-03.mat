@@ -111,7 +111,7 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - Color_7D9A58EC: {r: 0.3754716, g: 0.8031377, b: 1, a: 0.2}
+    - Color_7D9A58EC: {r: 0.37647057, g: 0.868801, b: 1, a: 0.40784314}
     - Color_F01C36BF: {r: 0.63529414, g: 1, b: 0.83443034, a: 0.3647059}
     - Vector2_37B21477: {r: 0.2, g: 0.2, b: 0, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
