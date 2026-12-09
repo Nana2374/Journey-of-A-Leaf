@@ -9,10 +9,12 @@ public class LeafAnimator : MonoBehaviour
     [SerializeField] LeafController leafController;
     [SerializeField] private Player_Input playerInput;   // drag from the Player
 
+    [Header("Effects")]
+    [SerializeField] private ParticleSystem wakeParticles;   // drag your Wake particle system here
+
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
     private static readonly int JumpHash = Animator.StringToHash("Jump");      // Trigger
     private static readonly int IsGroundedHash = Animator.StringToHash("IsGrounded");
-
 
     private static readonly int IsInWaterHash = Animator.StringToHash("IsInWater");
     private static readonly int BoatStartHash = Animator.StringToHash("BoatStart");
@@ -36,6 +38,7 @@ public class LeafAnimator : MonoBehaviour
         UpdateJump();
         UpdateGlide();
         UpdateWater();
+        UpdateWake();
     }
 
     void UpdateMovement()
@@ -51,8 +54,8 @@ public class LeafAnimator : MonoBehaviour
         float targetSpeed = horizontalVelocity.magnitude;
 
         currentSpeed = Mathf.Lerp(
-        currentSpeed, targetSpeed,
-        1f - Mathf.Exp(-Time.deltaTime / animationSmoothTime));
+            currentSpeed, targetSpeed,
+            1f - Mathf.Exp(-Time.deltaTime / animationSmoothTime));
 
         animator.SetFloat(SpeedHash, currentSpeed);
     }
@@ -124,5 +127,17 @@ public class LeafAnimator : MonoBehaviour
             0.1f,
             Time.deltaTime
         );
+    }
+
+    void UpdateWake()
+    {
+        if (wakeParticles == null) return;
+
+        // Wake only spawns while sailing on water (not on land, not gliding)
+        bool showWake = playerMovement.IsInWater && !playerMovement.IsGliding;
+
+        // Only stop new blobs from spawning; existing ones fade out naturally
+        var emission = wakeParticles.emission;
+        emission.enabled = showWake;
     }
 }
