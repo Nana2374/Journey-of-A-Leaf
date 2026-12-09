@@ -217,7 +217,123 @@ Shader "Custom/URP_FlockedVelvet"
             ENDHLSL
         }
 
-        UsePass "Universal Render Pipeline/Lit/ShadowCaster"
-        UsePass "Universal Render Pipeline/Lit/DepthOnly"
+        // ---------------- Shadow caster (replaces UsePass) ----------------
+        Pass
+        {
+            Name "ShadowCaster"
+            Tags { "LightMode"="ShadowCaster" }
+            ZWrite On
+            ZTest LEqual
+            ColorMask 0
+            Cull [_Cull]
+
+            HLSLPROGRAM
+            #pragma vertex ShadowVert
+            #pragma fragment ShadowFrag
+            #pragma multi_compile_instancing
+            #pragma multi_compile_vertex _ _CASTING_PUNCTUAL_LIGHT_SHADOW
+
+            float3 _LightDirection;
+            float3 _LightPosition;
+
+            struct ShadowVaryings { float4 positionCS : SV_POSITION; };
+
+            ShadowVaryings ShadowVert(Attributes IN)
+            {
+                ShadowVaryings OUT;
+                UNITY_SETUP_INSTANCE_ID(IN);
+                float3 pWS = TransformObjectToWorld(IN.positionOS.xyz);
+                float3 nWS = TransformObjectToWorldNormal(IN.normalOS);
+
+            #if _CASTING_PUNCTUAL_LIGHT_SHADOW
+                float3 lightDir = normalize(_LightPosition - pWS);
+            #else
+                float3 lightDir = _LightDirection;
+            #endif
+
+                float4 posCS = TransformWorldToHClip(ApplyShadowBias(pWS, nWS, lightDir));
+            #if UNITY_REVERSED_Z
+                posCS.z = min(posCS.z, UNITY_NEAR_CLIP_VALUE);
+            #else
+                posCS.z = max(posCS.z, UNITY_NEAR_CLIP_VALUE);
+            #endif
+                OUT.positionCS = posCS;
+                return OUT;
+            }
+
+            half4 ShadowFrag(ShadowVaryings IN) : SV_Target { return 0; }
+            ENDHLSL
+        }
+
+        // ---------------- Depth only (this is what the water foam reads) ----------------
+        Pass
+        {
+            Name "DepthOnly"
+            Tags { "LightMode"="DepthOnly" }
+            ZWrite On
+            ColorMask R
+            Cull [_Cull]
+
+            HLSLPROGRAM
+            #pragma vertex DepthVert
+            #pragma fragment DepthFrag
+            #pragma multi_compile_instancing
+
+            struct DepthVaryings { float4 positionCS : SV_POSITION; };
+
+            DepthVaryings DepthVert(Attributes IN)
+            {
+                DepthVaryings OUT;
+                UNITY_SETUP_INSTANCE_ID(IN);
+                OUT.positionCS = TransformObjectToHClip(IN.positionOS.xyz);
+                return OUT;
+            }
+
+            half DepthFrag(DepthVaryings IN) : SV_Target { return IN.positionCS.z; }
+            ENDHLSL
+        }
+
+        // ---------------- Depth + normals (used by SSAO / normals prepass) ----------------
+        Pass
+        {
+            Name "DepthNormals"
+            Tags { "LightMode"="DepthNormals" }
+            ZWrite On
+            Cull [_Cull]
+
+            HLSLPROGRAM
+            #pragma vertex DNVert
+            #pragma fragment DNFrag
+            #pragma multi_compile_instancing
+            #pragma multi_compile_fragment _ _GBUFFER_NORMALS_OCT
+
+            struct DNVaryings
+            {
+                float4 positionCS : SV_POSITION;
+                half3  normalWS   : TEXCOORD0;
+            };
+
+            DNVaryings DNVert(Attributes IN)
+            {
+                DNVaryings OUT;
+                UNITY_SETUP_INSTANCE_ID(IN);
+                OUT.positionCS = TransformObjectToHClip(IN.positionOS.xyz);
+                OUT.normalWS   = TransformObjectToWorldNormal(IN.normalOS);
+                return OUT;
+            }
+
+            half4 DNFrag(DNVaryings IN) : SV_Target
+            {
+                half3 n = normalize(IN.normalWS);
+            #if defined(_GBUFFER_NORMALS_OCT)
+                float2 oct = PackNormalOctQuadEncode(n);
+                float2 remapped = oct * 0.5 + 0.5;
+                return half4(PackFloat2To888(remapped), 0);
+            #else
+                return half4(n, 0);
+            #endif
+            }
+            ENDHLSL
+        }
     }
 }
