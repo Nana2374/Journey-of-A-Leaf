@@ -14592,7 +14592,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   audioSource: {fileID: 1060387993}
-  musicClip: {fileID: 8300000, guid: 0c3978bdd03e46745a0a98bc7ac11533, type: 3}
+  musicClip: {fileID: 8300000, guid: da852851b7e1c3d4683ba381625388bb, type: 3}
   volume: 1
   fadeDuration: 1.5
 --- !u!4 &1060387995
