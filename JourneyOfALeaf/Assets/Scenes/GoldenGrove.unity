@@ -4758,7 +4758,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   audioSource: {fileID: 570181332}
-  musicClip: {fileID: 8300000, guid: 0c3978bdd03e46745a0a98bc7ac11533, type: 3}
+  musicClip: {fileID: 8300000, guid: b97d68f5117e84744a00f046bb35e460, type: 3}
   volume: 1
   fadeDuration: 1.5
 --- !u!4 &570181334
@@ -6017,7 +6017,18 @@ PrefabInstance:
       propertyPath: m_Radius
       value: 0.2
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6976814887031622835, guid: d660ad89a5341c640807534b0e2b4571,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.0258
+      objectReference: {fileID: 0}
+    - target: {fileID: 6976814887031622835, guid: d660ad89a5341c640807534b0e2b4571,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.02
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 0}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
