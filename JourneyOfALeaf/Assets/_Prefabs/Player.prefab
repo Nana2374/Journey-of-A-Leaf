@@ -225,6 +225,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   leaf: {fileID: 6976814887031622835}
+  fullEffectHeight: -0.5
+  noEffectHeight: -0.43
+  currentHeight: 0
 --- !u!1 &3673659550531590937
 GameObject:
   m_ObjectHideFlags: 0
@@ -417,7 +420,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
-  - {fileID: 6976814887031622835}
   - {fileID: 1445256217412123704}
   m_Father: {fileID: 5468137505589457628}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -503,13 +505,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6156908301035957702}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.0258, y: 0, z: -0.02}
+  m_LocalRotation: {x: 1, y: 0.00000002235174, z: 0.000000030522514, w: -0.0000000034735372}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1406506912060824235}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 2292272832430528272}
+  m_LocalEulerAnglesHint: {x: 180, y: 0, z: 0}
 --- !u!1 &6191332399792006717
 GameObject:
   m_ObjectHideFlags: 0
@@ -784,6 +786,10 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 5159561568922083543}
+    - targetCorrespondingSourceObject: {fileID: 4903968278766433404, guid: 3de3fa78bf9bfde4fb73f5c7a31adeb2,
+        type: 3}
+      insertIndex: 0
+      addedObject: {fileID: 6976814887031622835}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2087542719772951117, guid: 3de3fa78bf9bfde4fb73f5c7a31adeb2,
         type: 3}
@@ -793,6 +799,12 @@ PrefabInstance:
 --- !u!4 &1445256217412123704 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5750876867269943124, guid: 3de3fa78bf9bfde4fb73f5c7a31adeb2,
+    type: 3}
+  m_PrefabInstance: {fileID: 6611755762222162796}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2292272832430528272 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4903968278766433404, guid: 3de3fa78bf9bfde4fb73f5c7a31adeb2,
     type: 3}
   m_PrefabInstance: {fileID: 6611755762222162796}
   m_PrefabAsset: {fileID: 0}

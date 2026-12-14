@@ -6020,12 +6020,27 @@ PrefabInstance:
     - target: {fileID: 6976814887031622835, guid: d660ad89a5341c640807534b0e2b4571,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.0258
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6976814887031622835, guid: d660ad89a5341c640807534b0e2b4571,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6976814887031622835, guid: d660ad89a5341c640807534b0e2b4571,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.02
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8606478691319305370, guid: d660ad89a5341c640807534b0e2b4571,
+        type: 3}
+      propertyPath: noEffectHeight
+      value: -0.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 8606478691319305370, guid: d660ad89a5341c640807534b0e2b4571,
+        type: 3}
+      propertyPath: fullEffectHeight
+      value: -0.5
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 0}

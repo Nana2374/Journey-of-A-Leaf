@@ -1,20 +1,27 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class GrassInteractor : MonoBehaviour
 {
     [SerializeField] private Transform leaf;
 
+    [Header("Leaf height above the player's pivot")]
+    [SerializeField] private float fullEffectHeight = 0.3f;
+    [SerializeField] private float noEffectHeight = 0.6f;
+    [SerializeField] private float currentHeight; // just for reading in the Inspector
+
     void LateUpdate()
     {
         Shader.SetGlobalVector("_PlayerPos", transform.position);
 
-        // If there's no leaf, or it's hidden, move its effect far away
-        Vector3 leafPos = (leaf != null && leaf.gameObject.activeInHierarchy)
-            ? leaf.position
-            : new Vector3(99999f, 0f, 99999f);
+        float amount = 0f;
 
-        Shader.SetGlobalVector("_LeafPos", leafPos);
+        if (leaf != null && leaf.gameObject.activeInHierarchy)
+        {
+            currentHeight = leaf.position.y - transform.position.y;
+            amount = Mathf.InverseLerp(noEffectHeight, fullEffectHeight, currentHeight);
+            Shader.SetGlobalVector("_LeafPos", leaf.position);
+        }
+
+        Shader.SetGlobalFloat("_LeafAmount", amount);
     }
 }
