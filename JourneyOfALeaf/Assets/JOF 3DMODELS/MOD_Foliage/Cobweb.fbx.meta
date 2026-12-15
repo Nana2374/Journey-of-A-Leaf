@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: MAT_TAW_Foliage
-    second: {fileID: 2100000, guid: fd852daf35d332a46a689cd38e4bf4ea, type: 2}
+    second: {fileID: 2100000, guid: a4c506847f61b5849bef2556d9c321fa, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

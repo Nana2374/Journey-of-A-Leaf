@@ -10,9 +10,9 @@ FBXHeaderExtension:  {
 		Month: 12
 		Day: 15
 		Hour: 10
-		Minute: 12
-		Second: 49
-		Millisecond: 18
+		Minute: 25
+		Second: 36
+		Millisecond: 103
 	}
 	Creator: "FBX SDK/FBX Plugins version 2020.3.6"
 	OtherFlags:  {
@@ -37,13 +37,13 @@ FBXHeaderExtension:  {
 			P: "Original|ApplicationVendor", "KString", "", "", "Autodesk"
 			P: "Original|ApplicationName", "KString", "", "", "Maya"
 			P: "Original|ApplicationVersion", "KString", "", "", "2025"
-			P: "Original|DateTime_GMT", "DateTime", "", "", "15/12/2026 02:12:49.018"
+			P: "Original|DateTime_GMT", "DateTime", "", "", "15/12/2026 02:25:36.103"
 			P: "Original|FileName", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\RedwoodHinterlands\Bush_3.fbx"
 			P: "LastSaved", "Compound", "", ""
 			P: "LastSaved|ApplicationVendor", "KString", "", "", "Autodesk"
 			P: "LastSaved|ApplicationName", "KString", "", "", "Maya"
 			P: "LastSaved|ApplicationVersion", "KString", "", "", "2025"
-			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "15/12/2026 02:12:49.018"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "15/12/2026 02:25:36.103"
 			P: "Original|ApplicationActiveProject", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\RedwoodHinterlands"
 			P: "Original|ApplicationNativeFile", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\TAW_ASSETS_Farmhouse_v04.ma"
 		}
@@ -80,7 +80,7 @@ GlobalSettings:  {
 
 Documents:  {
 	Count: 1
-	Document: 1771849214752, "", "Scene" {
+	Document: 1771849176096, "", "Scene" {
 		Properties70:  {
 			P: "SourceObject", "object", "", ""
 			P: "ActiveAnimStackName", "KString", "", "", "Take 001"
@@ -392,19 +392,21 @@ Objects:  {
 	Model: 1767066844496, "Model::Bush_3", "Mesh" {
 		Version: 232
 		Properties70:  {
-			P: "RotationPivot", "Vector3D", "Vector", "",0,1.13880789279938,0
-			P: "ScalingPivot", "Vector3D", "Vector", "",0,1.13880789279938,0
+			P: "RotationPivot", "Vector3D", "Vector", "",1087.18971252441,1.13880789279938,0
+			P: "ScalingOffset", "Vector3D", "Vector", "",978.470741271973,0,0
+			P: "ScalingPivot", "Vector3D", "Vector", "",108.718971252441,1.13880789279938,0
 			P: "RotationActive", "bool", "", "",1
 			P: "InheritType", "enum", "", "",1
 			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
 			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1087.18971252441,0,0
 			P: "Lcl Scaling", "Lcl Scaling", "", "A",10,10,10
 			P: "currentUVSet", "KString", "", "U", "map1"
 		}
 		Shading: T
 		Culling: "CullingOff"
 	}
-	Material: 1771907750416, "Material::MAT_TAW_Foliage", "" {
+	Material: 1771642296736, "Material::MAT_TAW_Foliage", "" {
 		Version: 102
 		ShadingModel: "unknown"
 		MultiLayer: 0
@@ -457,7 +459,7 @@ Objects:  {
 			P: "Maya|normalCameraFactor", "double", "Number", "",0
 		}
 	}
-	Video: 1771901082960, "Video::file2", "Clip" {
+	Video: 1771940375312, "Video::file2", "Clip" {
 		Type: "Clip"
 		Properties70:  {
 			P: "Path", "KString", "XRefUrl", "", "C:/Users/Diann/Downloads/foliage_UV_2.png"
@@ -467,7 +469,7 @@ Objects:  {
 		Filename: "C:/Users/Diann/Downloads/foliage_UV_2.png"
 		RelativeFilename: "..\..\..\..\..\..\..\Downloads\foliage_UV_2.png"
 	}
-	Texture: 1771901083920, "Texture::file2", "" {
+	Texture: 1771940362352, "Texture::file2", "" {
 		Type: "TextureVideoClip"
 		Version: 202
 		TextureName: "Texture::file2"
@@ -482,7 +484,7 @@ Objects:  {
 		Texture_Alpha_Source: "None"
 		Cropping: 0,0,0,0
 	}
-	Implementation: 1771697484768, "Implementation::MAT_TAW_Foliage_Implementation", "" {
+	Implementation: 1771910882832, "Implementation::MAT_TAW_Foliage_Implementation", "" {
 		Version: 100
 		Properties70:  {
 			P: "ShaderLanguage", "KString", "", "", "StandardSSL"
@@ -491,7 +493,7 @@ Objects:  {
 			P: "RootBindingName", "KString", "", "", "root"
 		}
 	}
-	BindingTable: 1771911383472, "BindingTable::root 16", "" {
+	BindingTable: 1771669990048, "BindingTable::root 18", "" {
 		Version: 100
 		Properties70:  {
 			P: "TargetName", "KString", "", "", "root"
@@ -551,20 +553,20 @@ Connections:  {
 	C: "OO",1767066844496,0
 	
 	;Texture::file2, Material::MAT_TAW_Foliage
-	C: "OP",1771901083920,1771907750416, "Maya|baseColor"
+	C: "OP",1771940362352,1771642296736, "Maya|baseColor"
 	
 	;Material::MAT_TAW_Foliage, Implementation::MAT_TAW_Foliage_Implementation
-	C: "OO",1771907750416,1771697484768
+	C: "OO",1771642296736,1771910882832
 	
-	;BindingTable::root 16, Implementation::MAT_TAW_Foliage_Implementation
-	C: "OO",1771911383472,1771697484768
+	;BindingTable::root 18, Implementation::MAT_TAW_Foliage_Implementation
+	C: "OO",1771669990048,1771910882832
 	
 	;Video::file2, Texture::file2
-	C: "OO",1771901082960,1771901083920
+	C: "OO",1771940375312,1771940362352
 	
 	;Geometry::, Model::Bush_3
 	C: "OO",1771055958880,1767066844496
 	
 	;Material::MAT_TAW_Foliage, Model::Bush_3
-	C: "OO",1771907750416,1767066844496
+	C: "OO",1771642296736,1767066844496
 }

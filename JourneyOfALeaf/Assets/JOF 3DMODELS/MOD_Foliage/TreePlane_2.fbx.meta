@@ -3,7 +3,12 @@ guid: ccaeefc5191109741b0ef64135acf0f3
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MAT_tree_plane
+    second: {fileID: 2100000, guid: 2d5a5906293743247a347eb5db122df7, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
