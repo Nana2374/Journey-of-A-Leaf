@@ -24,6 +24,10 @@ public class Player_Movement : MonoBehaviour
     // It stays true for a short grace period so one-frame flicker on slopes is ignored.
     public bool IsGrounded => Time.time - lastGroundedTime <= groundedGraceTime;
 
+    // True from the moment a jump is actually triggered (button/key) until the player lands.
+    // Use THIS for the jump animation: slopes and ledges can never set it.
+    public bool IsJumping { get; private set; }
+
     // Set true by the UI Jump Button's OnClick(), consumed next Update
     private bool jumpButtonPressed = false;
     // Controlled by Player_Glide
@@ -38,6 +42,8 @@ public class Player_Movement : MonoBehaviour
     {
         groundedPlayer = controller.isGrounded;
         if (groundedPlayer) lastGroundedTime = Time.time;
+        // Landed: the jump is over (only once we're no longer moving upward)
+        if (groundedPlayer && IsJumping && playerVelocity.y <= 0f) IsJumping = false;
         // -----------------------------------------
         // GROUNDING
         // -----------------------------------------
@@ -73,6 +79,7 @@ public class Player_Movement : MonoBehaviour
                     jumpHeight * -2f * gravityValue
                 );
             lastGroundedTime = -999f; // leaving the ground on purpose: no grace period
+            IsJumping = true;
         }
         // Reset the UI button flag every frame after it's been checked
         jumpButtonPressed = false;
@@ -129,6 +136,7 @@ public class Player_Movement : MonoBehaviour
         IsGliding = gliding;
         if (gliding)
         {
+            IsJumping = false; // gliding has its own animation
             // Remove normal falling velocity
             playerVelocity.y = 0f;
         }
@@ -139,6 +147,7 @@ public class Player_Movement : MonoBehaviour
         IsInWater = inWater;
         if (inWater)
         {
+            IsJumping = false;
             // Remove normal falling/jumping velocity so gravity doesn't
             // keep accumulating underneath the float correction
             playerVelocity.y = 0f;

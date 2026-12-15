@@ -49,10 +49,10 @@ public class Player_Animator : MonoBehaviour
 
     void UpdateJumpAnimation()
     {
-        bool isGrounded = playerMovement.IsGrounded;
+        bool isGrounded = playerMovement.IsGrounded; // smoothed: ignores one-frame slope flicker
         animator.SetBool(IsGroundedHash, isGrounded);
-        animator.SetBool(IsJumpingHash, !isGrounded &&
-            playerMovement.GetVerticalVelocity() > 0f &&
+        // Only true if a jump was actually started (see Player_Movement.IsJumping)
+        animator.SetBool(IsJumpingHash, playerMovement.IsJumping &&
             !playerMovement.IsGliding &&
             !playerMovement.IsInWater);
     }
