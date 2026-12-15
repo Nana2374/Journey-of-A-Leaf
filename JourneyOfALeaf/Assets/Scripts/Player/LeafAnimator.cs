@@ -13,7 +13,7 @@ public class LeafAnimator : MonoBehaviour
     [SerializeField] private ParticleSystem wakeParticles;   // drag your Wake particle system here
 
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
-    private static readonly int JumpHash = Animator.StringToHash("Jump");      // Trigger
+    private static readonly int IsJumpingHash = Animator.StringToHash("IsJumping"); // Bool
     private static readonly int IsGroundedHash = Animator.StringToHash("IsGrounded");
 
     private static readonly int IsInWaterHash = Animator.StringToHash("IsInWater");
@@ -29,7 +29,6 @@ public class LeafAnimator : MonoBehaviour
     [SerializeField] private float animationSmoothTime = 0.1f;
 
     private float currentSpeed;
-    private bool wasGrounded;
     private bool wasInWater;
 
     void Update()
@@ -62,19 +61,13 @@ public class LeafAnimator : MonoBehaviour
 
     void UpdateJump()
     {
-        bool isGrounded = controller.isGrounded;
+        bool isGrounded = playerMovement.IsGrounded; // smoothed: ignores one-frame slope flicker
         animator.SetBool(IsGroundedHash, isGrounded);
 
-        // Detect the moment the player leaves the ground
-        // This fires the trigger exactly once per jump, reliably
-        if (wasGrounded && !isGrounded &&
+        animator.SetBool(IsJumpingHash, !isGrounded &&
+            playerMovement.GetVerticalVelocity() > 0f &&
             !playerMovement.IsGliding &&
-            !playerMovement.IsInWater)
-        {
-            animator.SetTrigger(JumpHash);
-        }
-
-        wasGrounded = isGrounded;
+            !playerMovement.IsInWater);
     }
 
     void UpdateGlide()

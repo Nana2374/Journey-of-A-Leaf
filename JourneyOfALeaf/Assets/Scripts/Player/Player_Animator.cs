@@ -8,7 +8,7 @@ public class Player_Animator : MonoBehaviour
     [SerializeField] private Player_Input playerInput;
     [SerializeField] private CharacterController controller;
 
-    // Parameter hashes — faster than strings
+
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
     private static readonly int IsJumpingHash = Animator.StringToHash("IsJumping");
     private static readonly int IsGroundedHash = Animator.StringToHash("IsGrounded");
@@ -49,7 +49,7 @@ public class Player_Animator : MonoBehaviour
 
     void UpdateJumpAnimation()
     {
-        bool isGrounded = controller.isGrounded;
+        bool isGrounded = playerMovement.IsGrounded;
         animator.SetBool(IsGroundedHash, isGrounded);
         animator.SetBool(IsJumpingHash, !isGrounded &&
             playerMovement.GetVerticalVelocity() > 0f &&
@@ -59,13 +59,13 @@ public class Player_Animator : MonoBehaviour
 
     void UpdateGlideAnimation()
     {
-        // Stubbed — wire up when glide animation is ready
+
         animator.SetBool(IsGlidingHash, playerMovement.IsGliding);
     }
 
     void UpdateWaterAnimation()
     {
-        // Stubbed — wire up when water/boat animation is ready
+
         animator.SetBool(IsInWaterHash, playerMovement.IsInWater);
     }
 }

@@ -13,7 +13,7 @@ public class AntAnimator : MonoBehaviour
     [SerializeField] private Player_Input playerInput;   // drag from the Player
 
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
-    private static readonly int JumpHash = Animator.StringToHash("Jump");      // Trigger
+    private static readonly int IsJumpingHash = Animator.StringToHash("IsJumping"); // Bool
     private static readonly int IsGroundedHash = Animator.StringToHash("IsGrounded");
 
 
@@ -31,7 +31,6 @@ public class AntAnimator : MonoBehaviour
     [SerializeField] private float hideDelay = 0.5f;     // length of the shrink clip, in seconds
 
     private float currentSpeed;
-    private bool wasGrounded;
     private bool wasInWater;
     private Coroutine hideRoutine;
 
@@ -83,19 +82,13 @@ public class AntAnimator : MonoBehaviour
 
     void UpdateJump()
     {
-        bool isGrounded = controller.isGrounded;
+        bool isGrounded = playerMovement.IsGrounded; // smoothed: ignores one-frame slope flicker
         animator.SetBool(IsGroundedHash, isGrounded);
 
-        // Detect the moment the player leaves the ground
-        // This fires the trigger exactly once per jump, reliably
-        if (wasGrounded && !isGrounded &&
+        animator.SetBool(IsJumpingHash, !isGrounded &&
+            playerMovement.GetVerticalVelocity() > 0f &&
             !playerMovement.IsGliding &&
-            !playerMovement.IsInWater)
-        {
-            animator.SetTrigger(JumpHash);
-        }
-
-        wasGrounded = isGrounded;
+            !playerMovement.IsInWater);
     }
 
     void UpdateGlide()

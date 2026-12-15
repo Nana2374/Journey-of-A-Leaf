@@ -5,6 +5,11 @@ public class Player_Movement : MonoBehaviour
     [SerializeField] private float playerSpeed = 5.0f;
     [SerializeField] private float jumpHeight = 1.5f;
     [SerializeField] private float gravityValue = -9.81f;
+    [Header("Ground Detection")]
+    [Tooltip("How long (seconds) IsGrounded stays true after the controller briefly loses the ground. Stops slope flicker reaching the Animator.")]
+    [SerializeField] private float groundedGraceTime = 0.1f;
+    [Tooltip("Surfaces flatter than this count as ground for slope-walking. Walls and steeper faces are ignored.")]
+    [SerializeField] private float maxGroundAngle = 60f;
     [Header("References")]
     public CharacterController controller;
     // All raw input reading and camera-relative direction math now lives
@@ -12,6 +17,13 @@ public class Player_Movement : MonoBehaviour
     private Player_Input playerInput;
     private Vector3 playerVelocity;
     private bool groundedPlayer;
+    private float lastGroundedTime = -999f;
+    private Vector3 groundNormal = Vector3.up;
+
+    // Use THIS (not controller.isGrounded) for the Animator's IsGrounded parameter.
+    // It stays true for a short grace period so one-frame flicker on slopes is ignored.
+    public bool IsGrounded => Time.time - lastGroundedTime <= groundedGraceTime;
+
     // Set true by the UI Jump Button's OnClick(), consumed next Update
     private bool jumpButtonPressed = false;
     // Controlled by Player_Glide
@@ -25,6 +37,7 @@ public class Player_Movement : MonoBehaviour
     private void Update()
     {
         groundedPlayer = controller.isGrounded;
+        if (groundedPlayer) lastGroundedTime = Time.time;
         // -----------------------------------------
         // GROUNDING
         // -----------------------------------------
@@ -59,6 +72,7 @@ public class Player_Movement : MonoBehaviour
                 Mathf.Sqrt(
                     jumpHeight * -2f * gravityValue
                 );
+            lastGroundedTime = -999f; // leaving the ground on purpose: no grace period
         }
         // Reset the UI button flag every frame after it's been checked
         jumpButtonPressed = false;
@@ -73,12 +87,36 @@ public class Player_Movement : MonoBehaviour
         // -----------------------------------------
         // MOVEMENT
         // -----------------------------------------
-        Vector3 finalMove =
-            move * playerSpeed;
-        finalMove.y = playerVelocity.y;
+        Vector3 horizontal = move * playerSpeed;
+        horizontal.y = 0f;
+        float slopeY = 0f;
+
+        // Walk ALONG the slope surface instead of straight ahead, so the ant stays
+        // pressed to the ground going up or down (prevents losing ground contact).
+        if (groundedPlayer && playerVelocity.y <= 0f && !IsGliding && !IsInWater
+            && horizontal.sqrMagnitude > 0.0001f)
+        {
+            Vector3 along = Vector3.ProjectOnPlane(horizontal, groundNormal);
+            if (along.sqrMagnitude > 0.0001f)
+            {
+                along = along.normalized * horizontal.magnitude; // keep walking speed constant
+                horizontal = new Vector3(along.x, 0f, along.z);
+                slopeY = along.y;
+            }
+        }
+
+        Vector3 finalMove = horizontal;
+        finalMove.y = playerVelocity.y + slopeY;
         controller.Move(
             finalMove * Time.deltaTime
         );
+    }
+
+    // Remember the angle of the ground we're standing on (ignores walls and steep faces)
+    private void OnControllerColliderHit(ControllerColliderHit hit)
+    {
+        if (Vector3.Angle(hit.normal, Vector3.up) <= maxGroundAngle)
+            groundNormal = hit.normal;
     }
     // Call this from the UI Jump Button's OnClick() event
     public void TriggerJump()
