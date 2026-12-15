@@ -9,10 +9,10 @@ FBXHeaderExtension:  {
 		Year: 2026
 		Month: 12
 		Day: 15
-		Hour: 9
-		Minute: 33
-		Second: 31
-		Millisecond: 456
+		Hour: 10
+		Minute: 12
+		Second: 53
+		Millisecond: 433
 	}
 	Creator: "FBX SDK/FBX Plugins version 2020.3.6"
 	OtherFlags:  {
@@ -31,20 +31,20 @@ FBXHeaderExtension:  {
 			Comment: ""
 		}
 		Properties70:  {
-			P: "DocumentUrl", "KString", "Url", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Test_MESH\bUSH.fbx"
-			P: "SrcDocumentUrl", "KString", "Url", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Test_MESH\bUSH.fbx"
+			P: "DocumentUrl", "KString", "Url", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\RedwoodHinterlands\Bush_4.fbx"
+			P: "SrcDocumentUrl", "KString", "Url", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\RedwoodHinterlands\Bush_4.fbx"
 			P: "Original", "Compound", "", ""
 			P: "Original|ApplicationVendor", "KString", "", "", "Autodesk"
 			P: "Original|ApplicationName", "KString", "", "", "Maya"
 			P: "Original|ApplicationVersion", "KString", "", "", "2025"
-			P: "Original|DateTime_GMT", "DateTime", "", "", "15/12/2026 01:33:31.454"
-			P: "Original|FileName", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Test_MESH\bUSH.fbx"
+			P: "Original|DateTime_GMT", "DateTime", "", "", "15/12/2026 02:12:53.429"
+			P: "Original|FileName", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\RedwoodHinterlands\Bush_4.fbx"
 			P: "LastSaved", "Compound", "", ""
 			P: "LastSaved|ApplicationVendor", "KString", "", "", "Autodesk"
 			P: "LastSaved|ApplicationName", "KString", "", "", "Maya"
 			P: "LastSaved|ApplicationVersion", "KString", "", "", "2025"
-			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "15/12/2026 01:33:31.454"
-			P: "Original|ApplicationActiveProject", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Test_MESH"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "15/12/2026 02:12:53.429"
+			P: "Original|ApplicationActiveProject", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\RedwoodHinterlands"
 			P: "Original|ApplicationNativeFile", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Foliage_ASSETS\TAW_ASSETS_Farmhouse_v04.ma"
 		}
 	}
@@ -80,7 +80,7 @@ GlobalSettings:  {
 
 Documents:  {
 	Count: 1
-	Document: 1771703504736, "", "Scene" {
+	Document: 1771849163296, "", "Scene" {
 		Properties70:  {
 			P: "SourceObject", "object", "", ""
 			P: "ActiveAnimStackName", "KString", "", "", "Take 001"
@@ -288,7 +288,7 @@ Definitions:  {
 ;------------------------------------------------------------------
 
 Objects:  {
-	Geometry: 1771055958880, "Geometry::", "Mesh" {
+	Geometry: 1771055953504, "Geometry::", "Mesh" {
 		Vertices: *987 {
 			a: 2.60328483581543,9.35792922973633e-06,-1.50300765037537,1.50300788879395,9.35792922973633e-06,-2.60328555107117,-1.9073486328125e-06,9.35792922973633e-06,-3.00601530075073,-1.50300979614258,9.35792922973633e-06,-2.60328555107117,-2.60328483581543,9.35792922973633e-06,-1.50300765037537,-3.00601577758789,9.35792922973633e-06,0,-2.60328483581543,9.35792922973633e-06,1.50300765037537,-1.50300979614258,9.35792922973633e-06,2.60328555107117,-1.9073486328125e-06,9.35792922973633e-06,3.00601553916931,1.50300788879395,9.35792922973633e-06,2.60328555107117,2.60328483581543,9.35792922973633e-06,1.50300765037537,3.00601768493652,9.35792922973633e-06,0,3.40135765075684,0.621535241603851,-1.96377420425415,1.96377372741699,0.621535241603851,-3.4013569355011,-1.9073486328125e-06,0.621535241603851,-3.9275484085083,-1.96377372741699,0.621535241603851,-3.4013569355011,-3.40135765075684,0.621535241603851,-1.96377420425415,-3.92754936218262,0.621535241603851,0,-3.40135765075684,0.621535241603851,1.96377444267273,-1.96377372741699,0.621535241603851,3.4013569355011,-1.9073486328125e-06,0.621535241603851,3.92754817008972,1.96377372741699,0.621535241603851,3.4013569355011,3.40135765075684,0.621535241603851,1.96377444267273,3.92754936218262,0.621535241603851,0,3.68160057067871,1.8281797170639,-2.1255738735199,2.12557411193848,1.8281797170639,-3.68160200119019,-1.9073486328125e-06,1.8281797170639,-4.25114774703979,-2.12557411193848,1.8281797170639,-3.68160200119019,-3.68160057067871,1.8281797170639,-2.1255738735199,-4.25115013122559,1.8281797170639,0,-3.68160057067871,1.8281797170639,2.1255738735199,-2.12557411193848,1.8281797170639,3.68160223960876,-1.9073486328125e-06,1.8281797170639,4.25114822387695,2.12557411193848,1.8281797170639,3.68160223960876,3.68160057067871,1.8281797170639,2.1255738735199,4.25115013122559,1.8281797170639,0,3.40135765075684,3.03482437133789,-1.96377420425415,1.96377372741699,3.03482437133789,-3.4013569355011,-1.9073486328125e-06,3.03482437133789,-3.9275484085083,-1.96377372741699,3.03482437133789,-3.4013569355011,
 -3.40135765075684,3.03482437133789,-1.96377420425415,-3.92754936218262,3.03482437133789,0,-3.40135765075684,3.03482437133789,1.96377444267273,-1.96377372741699,3.03482437133789,3.4013569355011,-1.9073486328125e-06,3.03482437133789,3.92754817008972,1.96377372741699,3.03482437133789,3.4013569355011,3.40135765075684,3.03482437133789,1.96377444267273,3.92754936218262,3.03482437133789,0,2.60328483581543,4.05776786804199,-1.50300765037537,1.50300788879395,4.05776786804199,-2.60328555107117,-1.9073486328125e-06,4.05776786804199,-3.00601530075073,-1.50300979614258,4.05776786804199,-2.60328555107117,-2.60328483581543,4.05776786804199,-1.50300765037537,-3.00601577758789,4.05776786804199,0,-2.60328483581543,4.05776786804199,1.50300765037537,-1.50300979614258,4.05776786804199,2.60328555107117,-1.9073486328125e-06,4.05776786804199,3.00601553916931,1.50300788879395,4.05776786804199,2.60328555107117,2.60328483581543,4.05776786804199,1.50300765037537,3.00601768493652,4.05776786804199,0,1.40888786315918,4.74127674102783,-0.813421964645386,0.813421249389648,4.74127674102783,-1.40888833999634,-1.9073486328125e-06,4.74127674102783,-1.62684392929077,-0.813425064086914,4.74127674102783,-1.40888833999634,-1.40888786315918,4.74127674102783,-0.813421964645386,-1.62684440612793,4.74127674102783,0,-1.40888786315918,4.74127674102783,0.813421964645386,-0.813425064086914,4.74127674102783,1.40888857841492,-1.9073486328125e-06,4.74127674102783,1.62684416770935,0.813421249389648,4.74127674102783,1.40888857841492,1.40888786315918,4.74127674102783,0.813421964645386,1.62684440612793,4.74127674102783,0,-1.9073486328125e-06,0,0,-1.9073486328125e-06,4.98129463195801,0,4.35122108459473,2.64181470870972,-2.78925061225891,2.51216125488281,2.64181470870972,-4.62828159332275,-1.9073486328125e-06,2.64181470870972,-5.30141067504883,-2.51215744018555,2.64181470870972,-4.62828159332275,-4.3511905670166,2.64181470870972,-2.78925061225891,-5.02431678771973,2.64181470870972,-0.277091503143311,-4.3511905670166,2.64181470870972,2.23506760597229,-2.51215744018555,2.64181470870972,4.07409811019897,
@@ -406,7 +406,7 @@ Objects:  {
 			}
 		}
 	}
-	Model: 1767061261584, "Model::Bush", "Mesh" {
+	Model: 1767065598784, "Model::Bush_4", "Mesh" {
 		Version: 232
 		Properties70:  {
 			P: "RotationPivot", "Vector3D", "Vector", "",0.134605407714844,2.97064165771008,-0.346056699752808
@@ -415,12 +415,13 @@ Objects:  {
 			P: "InheritType", "enum", "", "",1
 			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
 			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",10,10,10
 			P: "currentUVSet", "KString", "", "U", "map1"
 		}
 		Shading: T
 		Culling: "CullingOff"
 	}
-	Material: 1771750788976, "Material::MAT_TAW_Foliage", "" {
+	Material: 1771855999728, "Material::MAT_TAW_Foliage", "" {
 		Version: 102
 		ShadingModel: "unknown"
 		MultiLayer: 0
@@ -473,17 +474,17 @@ Objects:  {
 			P: "Maya|normalCameraFactor", "double", "Number", "",0
 		}
 	}
-	Video: 1771317226464, "Video::file2", "Clip" {
+	Video: 1771947963696, "Video::file2", "Clip" {
 		Type: "Clip"
 		Properties70:  {
 			P: "Path", "KString", "XRefUrl", "", "C:/Users/Diann/Downloads/foliage_UV_2.png"
-			P: "RelPath", "KString", "XRefUrl", "", "..\..\..\..\..\..\Downloads\foliage_UV_2.png"
+			P: "RelPath", "KString", "XRefUrl", "", "..\..\..\..\..\..\..\Downloads\foliage_UV_2.png"
 		}
 		UseMipMap: 0
 		Filename: "C:/Users/Diann/Downloads/foliage_UV_2.png"
-		RelativeFilename: "..\..\..\..\..\..\Downloads\foliage_UV_2.png"
+		RelativeFilename: "..\..\..\..\..\..\..\Downloads\foliage_UV_2.png"
 	}
-	Texture: 1771317225984, "Texture::file2", "" {
+	Texture: 1771947960816, "Texture::file2", "" {
 		Type: "TextureVideoClip"
 		Version: 202
 		TextureName: "Texture::file2"
@@ -492,13 +493,13 @@ Objects:  {
 		}
 		Media: "Video::file2"
 		FileName: "C:/Users/Diann/Downloads/foliage_UV_2.png"
-		RelativeFilename: "..\..\..\..\..\..\Downloads\foliage_UV_2.png"
+		RelativeFilename: "..\..\..\..\..\..\..\Downloads\foliage_UV_2.png"
 		ModelUVTranslation: 0,0
 		ModelUVScaling: 1,1
 		Texture_Alpha_Source: "None"
 		Cropping: 0,0,0,0
 	}
-	Implementation: 1767122007936, "Implementation::MAT_TAW_Foliage_Implementation", "" {
+	Implementation: 1771700561104, "Implementation::MAT_TAW_Foliage_Implementation", "" {
 		Version: 100
 		Properties70:  {
 			P: "ShaderLanguage", "KString", "", "", "StandardSSL"
@@ -507,7 +508,7 @@ Objects:  {
 			P: "RootBindingName", "KString", "", "", "root"
 		}
 	}
-	BindingTable: 1766953644192, "BindingTable::root 2", "" {
+	BindingTable: 1771931754736, "BindingTable::root 17", "" {
 		Version: 100
 		Properties70:  {
 			P: "TargetName", "KString", "", "", "root"
@@ -563,24 +564,24 @@ Objects:  {
 
 Connections:  {
 	
-	;Model::Bush, Model::RootNode
-	C: "OO",1767061261584,0
+	;Model::Bush_4, Model::RootNode
+	C: "OO",1767065598784,0
 	
 	;Texture::file2, Material::MAT_TAW_Foliage
-	C: "OP",1771317225984,1771750788976, "Maya|baseColor"
+	C: "OP",1771947960816,1771855999728, "Maya|baseColor"
 	
 	;Material::MAT_TAW_Foliage, Implementation::MAT_TAW_Foliage_Implementation
-	C: "OO",1771750788976,1767122007936
+	C: "OO",1771855999728,1771700561104
 	
-	;BindingTable::root 2, Implementation::MAT_TAW_Foliage_Implementation
-	C: "OO",1766953644192,1767122007936
+	;BindingTable::root 17, Implementation::MAT_TAW_Foliage_Implementation
+	C: "OO",1771931754736,1771700561104
 	
 	;Video::file2, Texture::file2
-	C: "OO",1771317226464,1771317225984
+	C: "OO",1771947963696,1771947960816
 	
-	;Geometry::, Model::Bush
-	C: "OO",1771055958880,1767061261584
+	;Geometry::, Model::Bush_4
+	C: "OO",1771055953504,1767065598784
 	
-	;Material::MAT_TAW_Foliage, Model::Bush
-	C: "OO",1771750788976,1767061261584
+	;Material::MAT_TAW_Foliage, Model::Bush_4
+	C: "OO",1771855999728,1767065598784
 }

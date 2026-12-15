@@ -1,14 +1,9 @@
 fileFormatVersion: 2
-guid: b3563d6c11f468e4894683dc2dcc4774
+guid: 07f3873a76bc4084bbac089f8f90e5e2
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects:
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: MAT_TAW_Foliage
-    second: {fileID: 2100000, guid: fd852daf35d332a46a689cd38e4bf4ea, type: 2}
+  externalObjects: {}
   materials:
     materialImportMode: 2
     materialName: 0
