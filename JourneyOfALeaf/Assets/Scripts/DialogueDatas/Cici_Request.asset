@@ -12,14 +12,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a26d45190637f74c8d2a851511855b9, type: 3}
   m_Name: Cici_Request
   m_EditorClassIdentifier: 
+  voiceClip: {fileID: 0}
+  voicePitch: 0.9
+  pitchVariation: 0.1
+  charactersPerSecond: 30
   lines:
   - speakerName: Meep
     text: 'That top hat...that bow tie...
 
 '
+    emote: 0
   - speakerName: Meep
     text: Oh my GOODNESS! You're Monsieur Cici! I have your Seed-D at home!
+    emote: 0
   - speakerName: Monsieur Cici
     text: Oui~ Tis I, Monsieur Cici! Always happy to meet a fan~
+    emote: 0
   - speakerName: Monsieur Cici
     text: Say, could you get me a berry? Feeling a little peckish~
+    emote: 0

@@ -2,6 +2,16 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+public enum DialogueEmote
+{
+    None,
+    Happy,
+    Confused,
+    Idea,
+    Shock,
+    Thinking
+}
+
 // DATA ASSET. Create one per conversation via:
 // Project window -> Create -> Ant Game -> Dialogue Data
 [CreateAssetMenu(fileName = "NewDialogue", menuName = "Ant Game/Dialogue Data")]
@@ -12,7 +22,23 @@ public class DialogueData : ScriptableObject
     {
         public string speakerName;
         [TextArea(2, 4)] public string text;
+
+        [Tooltip("Played once when this line starts. Looked up in DialogueManager's emote list.")]
+        public DialogueEmote emote = DialogueEmote.None;
     }
+
+    [Header("Voice (per NPC)")]
+    [Tooltip("Optional fallback, only used for letters that have no recorded clip in the manager.")]
+    public AudioClip voiceClip;
+
+    [Tooltip("Base pitch of this NPC's voice. <1 = deeper, >1 = higher.")]
+    [Range(0.5f, 2f)] public float voicePitch = 1f;
+
+    [Tooltip("Random +/- pitch added to every blip, gives the 'babbling' feel.")]
+    [Range(0f, 0.5f)] public float pitchVariation = 0.1f;
+
+    [Tooltip("Characters revealed per second for this NPC.")]
+    public float charactersPerSecond = 30f;
 
     public Line[] lines;
 }

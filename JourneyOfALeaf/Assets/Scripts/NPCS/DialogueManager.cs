@@ -14,6 +14,18 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private TMP_Text speakerNameText;
     [SerializeField] private TMP_Text dialogueText;
 
+    [Header("Audio")]
+    [SerializeField] private DialogueAudio dialogueAudio;
+
+    [Header("Typewriter")]
+    [Tooltip("Fallback speed if the DialogueData doesn't set one")]
+    [SerializeField] private float defaultCharactersPerSecond = 30f;
+    [Tooltip("Extra pause (seconds) after these characters")]
+    [SerializeField] private float commaPause = 0.12f;
+    [SerializeField] private float sentencePause = 0.3f;
+    [Tooltip("Play a letter sound every N characters (1 = every letter, 2 = every other)")]
+    [SerializeField, Min(1)] private int blipEveryNCharacters = 2;
+
     [Header("Quest Item Highlighting")]
     [Tooltip("Words that will automatically be shown in bold red")]
     [SerializeField] private string[] questKeywords = { "berry", "flower", "fish" };
@@ -27,6 +39,9 @@ public class DialogueManager : MonoBehaviour
     private int currentLineIndex;
     private Action onComplete;
     private Regex highlightRegex;
+
+    private Coroutine typingRoutine;
+    private bool isTyping;
 
     private void Awake()
     {
@@ -63,7 +78,6 @@ public class DialogueManager : MonoBehaviour
         }
 
         // \b = word boundary, so "fish" won't match inside "selfish"
-        // s? lets plurals match too: berry -> berries needs its own entry, but fish -> fishs is harmless
         string pattern = @"\b(" + string.Join("|", escaped) + @")\b";
         highlightRegex = new Regex(pattern, RegexOptions.IgnoreCase);
     }
@@ -94,10 +108,18 @@ public class DialogueManager : MonoBehaviour
         ShowCurrentLine();
     }
 
-    // Hook this to a full-panel "tap to continue" button
+    // Hook this to a full-panel "tap to continue" button.
+    // First tap while text is still typing = reveal the whole line.
+    // Next tap = go to the next line.
     public void AdvanceDialogue()
     {
         if (currentDialogue == null) return;
+
+        if (isTyping)
+        {
+            FinishTyping();
+            return;
+        }
 
         currentLineIndex++;
 
@@ -116,10 +138,63 @@ public class DialogueManager : MonoBehaviour
         DialogueData.Line line = currentDialogue.lines[currentLineIndex];
         speakerNameText.text = line.speakerName;
         dialogueText.text = HighlightKeywords(line.text);
+
+        if (dialogueAudio != null)
+            dialogueAudio.PlayEmote(line.emote);
+
+        if (typingRoutine != null) StopCoroutine(typingRoutine);
+        typingRoutine = StartCoroutine(TypeLine());
+    }
+
+    private IEnumerator TypeLine()
+    {
+        isTyping = true;
+
+        // Hide everything, then reveal one character at a time.
+        // maxVisibleCharacters ignores rich-text tags, so <b><color> highlights still work.
+        dialogueText.maxVisibleCharacters = 0;
+        dialogueText.ForceMeshUpdate();
+
+        int total = dialogueText.textInfo.characterCount;
+        float cps = currentDialogue.charactersPerSecond > 0f
+            ? currentDialogue.charactersPerSecond
+            : defaultCharactersPerSecond;
+        float delay = 1f / cps;
+
+        for (int i = 0; i < total; i++)
+        {
+            dialogueText.maxVisibleCharacters = i + 1;
+
+            char c = dialogueText.textInfo.characterInfo[i].character;
+
+            if (char.IsLetter(c) && i % blipEveryNCharacters == 0 && dialogueAudio != null)
+                dialogueAudio.PlayLetter(c, currentDialogue);
+
+            float wait = delay;
+            if (c == ',' || c == ';' || c == ':') wait += commaPause;
+            else if (c == '.' || c == '!' || c == '?') wait += sentencePause;
+
+            yield return new WaitForSeconds(wait);
+        }
+
+        isTyping = false;
+        typingRoutine = null;
+    }
+
+    private void FinishTyping()
+    {
+        if (typingRoutine != null)
+        {
+            StopCoroutine(typingRoutine);
+            typingRoutine = null;
+        }
+        dialogueText.maxVisibleCharacters = int.MaxValue;
+        isTyping = false;
     }
 
     private void EndDialogue()
     {
+        FinishTyping();
         dialoguePanel.SetActive(false);
         SetHudVisible(true);
 

@@ -12,10 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a26d45190637f74c8d2a851511855b9, type: 3}
   m_Name: Ribit_Request_Flower
   m_EditorClassIdentifier: 
+  voiceClip: {fileID: 0}
+  voicePitch: 1
+  pitchVariation: 0.1
+  charactersPerSecond: 30
   lines:
   - speakerName: Ribit
     text: Can you get me another thing?
+    emote: 0
   - speakerName: Ribit
     text: Flower!
+    emote: 0
   - speakerName: Meep
     text: I will go get it
+    emote: 0

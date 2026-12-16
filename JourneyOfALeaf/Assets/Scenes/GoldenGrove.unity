@@ -583,7 +583,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1003696920}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: AdvanceDialogue
         m_Mode: 1
@@ -13755,60 +13755,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1000339312}
   m_CullTransparentMesh: 1
---- !u!1 &1003696919
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1003696921}
-  - component: {fileID: 1003696920}
-  m_Layer: 0
-  m_Name: DialogueManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1003696920
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1003696919}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 64c447a714445fa46834cbf9bcf36523, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  dialoguePanel: {fileID: 1694433674}
-  speakerNameText: {fileID: 1184287175}
-  dialogueText: {fileID: 1190910664}
-  questKeywords:
-  - berry
-  - flower
-  - fish
-  highlightColor: '#FF0000'
-  hudToHideDuringDialogue:
-  - {fileID: 900709877}
---- !u!4 &1003696921
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1003696919}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1006010420 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2236656556290325555, guid: c0e156404ed1c2d45b0abab189e0f546,
@@ -37950,6 +37896,94 @@ Transform:
   - {fileID: 1334332243}
   m_Father: {fileID: 231317873}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1837824993
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5122080311236884860, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_Name
+      value: DialogueManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: dialogueText
+      value: 
+      objectReference: {fileID: 1190910664}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: dialoguePanel
+      value: 
+      objectReference: {fileID: 1694433674}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: speakerNameText
+      value: 
+      objectReference: {fileID: 1184287175}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: hudToHideDuringDialogue.Array.data[0]
+      value: 
+      objectReference: {fileID: 900709877}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a47695f1e74209b48870c774213c9b8c, type: 3}
 --- !u!4 &1848940791 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1648074998751081510, guid: 7939af0ccfe1bb04bbb17cfdee4172c8,
@@ -40505,7 +40539,7 @@ SceneRoots:
   - {fileID: 1234140080}
   - {fileID: 2093662770}
   - {fileID: 1312464611}
-  - {fileID: 1003696921}
+  - {fileID: 1837824993}
   - {fileID: 1652834930}
   - {fileID: 1497274430}
   - {fileID: 679915004}

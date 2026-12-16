@@ -12,6 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a26d45190637f74c8d2a851511855b9, type: 3}
   m_Name: Pip_Intro
   m_EditorClassIdentifier: 
+  voiceClip: {fileID: 0}
+  voicePitch: 1.2
+  pitchVariation: 0.1
+  charactersPerSecond: 30
   lines:
   - speakerName: Pip
     text: Hi im Pip!
+    emote: 0

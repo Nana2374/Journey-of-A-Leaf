@@ -1,0 +1,77 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+// Handles all dialogue sounds: per-letter voice blips and emote SFX.
+// DialogueManager just tells this script what to play.
+public class DialogueAudio : MonoBehaviour
+{
+    [Serializable]
+    public class EmoteSfx
+    {
+        public DialogueEmote emote;
+        public AudioClip clip;
+        [Range(0f, 1f)] public float volume = 1f;
+    }
+
+    [Header("Voice")]
+    [Tooltip("Drag all your letter recordings here, in any order. Each clip is matched by the FIRST character of its file name (a.wav -> A, b_sfx.wav -> B).")]
+    [SerializeField] private AudioClip[] letterClips;
+    [Tooltip("Fallback blip for letters with no clip, or if letterClips is empty")]
+    [SerializeField] private AudioClip defaultVoiceClip;
+    [SerializeField] private AudioSource voiceSource;
+
+    [Header("Emotes")]
+    [SerializeField] private AudioSource emoteSource;
+    [SerializeField] private EmoteSfx[] emoteSfx;
+
+    private readonly Dictionary<char, AudioClip> letterLookup = new Dictionary<char, AudioClip>();
+
+    private void Awake()
+    {
+        BuildLetterLookup();
+    }
+
+    private void BuildLetterLookup()
+    {
+        letterLookup.Clear();
+        if (letterClips == null) return;
+
+        foreach (AudioClip clip in letterClips)
+        {
+            if (clip == null || string.IsNullOrEmpty(clip.name)) continue;
+            char key = char.ToLowerInvariant(clip.name.Trim()[0]);
+            letterLookup[key] = clip;
+        }
+    }
+
+    // Plays the recorded sound for this letter using the NPC's pitch settings
+    public void PlayLetter(char letter, DialogueData voice)
+    {
+        if (voiceSource == null || voice == null) return;
+
+        // 1) recorded sound for this letter, 2) this NPC's fallback clip, 3) default clip
+        AudioClip clip;
+        if (!letterLookup.TryGetValue(char.ToLowerInvariant(letter), out clip))
+            clip = voice.voiceClip != null ? voice.voiceClip : defaultVoiceClip;
+        if (clip == null) return;
+
+        float variation = UnityEngine.Random.Range(-voice.pitchVariation, voice.pitchVariation);
+        voiceSource.pitch = Mathf.Max(0.1f, voice.voicePitch + variation);
+        voiceSource.PlayOneShot(clip);
+    }
+
+    public void PlayEmote(DialogueEmote emote)
+    {
+        if (emote == DialogueEmote.None || emoteSource == null || emoteSfx == null) return;
+
+        foreach (EmoteSfx sfx in emoteSfx)
+        {
+            if (sfx.emote == emote && sfx.clip != null)
+            {
+                emoteSource.PlayOneShot(sfx.clip, sfx.volume);
+                return;
+            }
+        }
+    }
+}

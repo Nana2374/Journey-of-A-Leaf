@@ -9718,60 +9718,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 867911462}
   m_CullTransparentMesh: 1
---- !u!1 &871231002
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 871231004}
-  - component: {fileID: 871231003}
-  m_Layer: 0
-  m_Name: DialogueManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &871231003
+--- !u!114 &871231003 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+    type: 3}
+  m_PrefabInstance: {fileID: 4709093893202821929}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 871231002}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64c447a714445fa46834cbf9bcf36523, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dialoguePanel: {fileID: 1249075631}
-  speakerNameText: {fileID: 372424784}
-  dialogueText: {fileID: 1370375699}
-  questKeywords:
-  - berry
-  - flower
-  - fish
-  highlightColor: '#FF0000'
-  hudToHideDuringDialogue:
-  - {fileID: 716305700}
---- !u!4 &871231004
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 871231002}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &939962544
 GameObject:
   m_ObjectHideFlags: 3
@@ -11151,7 +11109,7 @@ MonoBehaviour:
   introDialogue: {fileID: 11400000, guid: 842a36669f12b4142916c0bf0c6ef2fe, type: 2}
   dropRadius: 1.5
   disappearDelay: 0.75
-  npcAnimation: {fileID: 0}
+  npcAnimation: {fileID: 1159652957}
 --- !u!4 &1159652961
 Transform:
   m_ObjectHideFlags: 0
@@ -34998,6 +34956,94 @@ RectTransform:
   m_AnchoredPosition: {x: -0.00018310547, y: 48.00003}
   m_SizeDelta: {x: 1000, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1001 &4709093893202821929
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2846087875984786325, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5122080311236884860, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: m_Name
+      value: DialogueManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: dialogueText
+      value: 
+      objectReference: {fileID: 1370375699}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: dialoguePanel
+      value: 
+      objectReference: {fileID: 1249075631}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: speakerNameText
+      value: 
+      objectReference: {fileID: 372424784}
+    - target: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+        type: 3}
+      propertyPath: hudToHideDuringDialogue.Array.data[0]
+      value: 
+      objectReference: {fileID: 716305700}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a47695f1e74209b48870c774213c9b8c, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -35010,7 +35056,7 @@ SceneRoots:
   - {fileID: 1418991315}
   - {fileID: 1008360932}
   - {fileID: 10868815}
-  - {fileID: 871231004}
+  - {fileID: 4709093893202821929}
   - {fileID: 631950765}
   - {fileID: 1195211933}
   - {fileID: 74293451}
