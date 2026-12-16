@@ -50,15 +50,19 @@ public class DialogueAudio : MonoBehaviour
     {
         if (voiceSource == null || voice == null) return;
 
-        // 1) recorded sound for this letter, 2) this NPC's fallback clip, 3) default clip
+        // Recorded sound for this letter, otherwise the default clip (may be empty = silent)
         AudioClip clip;
         if (!letterLookup.TryGetValue(char.ToLowerInvariant(letter), out clip))
-            clip = voice.voiceClip != null ? voice.voiceClip : defaultVoiceClip;
+            clip = defaultVoiceClip;
         if (clip == null) return;
 
         float variation = UnityEngine.Random.Range(-voice.pitchVariation, voice.pitchVariation);
         voiceSource.pitch = Mathf.Max(0.1f, voice.voicePitch + variation);
-        voiceSource.PlayOneShot(clip);
+
+        // Play() instead of PlayOneShot(): each new letter cuts off the previous one,
+        // so letters don't pile up and blend together (e.g. "s" + "h" sounding like "sh")
+        voiceSource.clip = clip;
+        voiceSource.Play();
     }
 
     public void PlayEmote(DialogueEmote emote)

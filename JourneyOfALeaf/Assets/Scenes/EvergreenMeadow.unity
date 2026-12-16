@@ -6140,7 +6140,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 738081258}
         m_TargetAssemblyTypeName: DialogueManager, Assembly-CSharp
         m_MethodName: AdvanceDialogue
         m_Mode: 1
@@ -13480,6 +13480,18 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a47695f1e74209b48870c774213c9b8c, type: 3}
+--- !u!114 &738081258 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7107138646260069824, guid: a47695f1e74209b48870c774213c9b8c,
+    type: 3}
+  m_PrefabInstance: {fileID: 738081257}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64c447a714445fa46834cbf9bcf36523, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &759014223
 GameObject:
   m_ObjectHideFlags: 0

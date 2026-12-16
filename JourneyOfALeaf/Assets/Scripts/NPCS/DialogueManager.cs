@@ -23,8 +23,12 @@ public class DialogueManager : MonoBehaviour
     [Tooltip("Extra pause (seconds) after these characters")]
     [SerializeField] private float commaPause = 0.12f;
     [SerializeField] private float sentencePause = 0.3f;
-    [Tooltip("Play a letter sound every N characters (1 = every letter, 2 = every other)")]
-    [SerializeField, Min(1)] private int blipEveryNCharacters = 2;
+    [Tooltip("The first N letters of every word always play a sound, so each word is clearly heard")]
+    [SerializeField, Min(1)] private int firstLettersPerWord = 3;
+    [Tooltip("After those first letters, play a sound every N letters (1 = every letter, 2 = every other)")]
+    [SerializeField, Min(1)] private int blipEveryNLettersAfter = 2;
+    [Tooltip("Extra pause (seconds) between words, keeps the end of one word from blending into the start of the next")]
+    [SerializeField] private float wordGapPause = 0.05f;
 
     [Header("Quest Item Highlighting")]
     [Tooltip("Words that will automatically be shown in bold red")]
@@ -161,17 +165,32 @@ public class DialogueManager : MonoBehaviour
             : defaultCharactersPerSecond;
         float delay = 1f / cps;
 
+        int lettersIntoWord = 0; // resets at every space
+
         for (int i = 0; i < total; i++)
         {
             dialogueText.maxVisibleCharacters = i + 1;
 
             char c = dialogueText.textInfo.characterInfo[i].character;
 
-            if (char.IsLetter(c) && i % blipEveryNCharacters == 0 && dialogueAudio != null)
-                dialogueAudio.PlayLetter(c, currentDialogue);
+            if (char.IsWhiteSpace(c))
+            {
+                lettersIntoWord = 0;
+            }
+            else if (char.IsLetter(c))
+            {
+                lettersIntoWord++;
+
+                bool inFirstLetters = lettersIntoWord <= firstLettersPerWord;
+                bool onBeat = (lettersIntoWord - firstLettersPerWord) % blipEveryNLettersAfter == 0;
+
+                if ((inFirstLetters || onBeat) && dialogueAudio != null)
+                    dialogueAudio.PlayLetter(c, currentDialogue);
+            }
 
             float wait = delay;
-            if (c == ',' || c == ';' || c == ':') wait += commaPause;
+            if (char.IsWhiteSpace(c)) wait += wordGapPause;
+            else if (c == ',' || c == ';' || c == ':') wait += commaPause;
             else if (c == '.' || c == '!' || c == '?') wait += sentencePause;
 
             yield return new WaitForSeconds(wait);
