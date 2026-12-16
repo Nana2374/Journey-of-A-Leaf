@@ -142,19 +142,19 @@ MonoBehaviour:
   emoteSfx:
   - emote: 1
     clip: {fileID: 8300000, guid: 170053159903c874189c7d8abdbc6ca0, type: 3}
-    volume: 0
+    volume: 0.4
   - emote: 2
     clip: {fileID: 8300000, guid: 9751542bda9509949bcef17654cc4931, type: 3}
-    volume: 0
+    volume: 0.6
   - emote: 3
     clip: {fileID: 8300000, guid: aa8b0c7df17bf404f8bb2205983b086d, type: 3}
-    volume: 0
+    volume: 0.6
   - emote: 4
     clip: {fileID: 8300000, guid: 2db16ce48a49dd24989e9d8ba64a495f, type: 3}
-    volume: 0
+    volume: 0.6
   - emote: 5
     clip: {fileID: 8300000, guid: d15a215313075ec41b40af100bad190a, type: 3}
-    volume: 0
+    volume: 0.6
   normalSnapshot: {fileID: 24500006, guid: cf9d1b1ee56d8104f8c006aefa994f9d, type: 2}
   dialogueSnapshot: {fileID: -1628302787583015371, guid: cf9d1b1ee56d8104f8c006aefa994f9d,
     type: 2}

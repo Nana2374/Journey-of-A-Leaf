@@ -19,10 +19,10 @@ MonoBehaviour:
   lines:
   - speakerName: Ribit
     text: Im really HUNGRY!
-    emote: 0
+    emote: 4
   - speakerName: Meep
     text: oh what can i get for you?
     emote: 0
   - speakerName: Ribit
     text: Could you get me 2 fish?
-    emote: 0
+    emote: 5

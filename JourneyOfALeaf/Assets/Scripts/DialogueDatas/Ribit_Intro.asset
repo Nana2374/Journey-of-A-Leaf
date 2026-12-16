@@ -19,4 +19,4 @@ MonoBehaviour:
   lines:
   - speakerName: Ribit
     text: HI! HI! IM Ribit!
-    emote: 0
+    emote: 1

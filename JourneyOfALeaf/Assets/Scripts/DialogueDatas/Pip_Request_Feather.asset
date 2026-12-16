@@ -19,7 +19,7 @@ MonoBehaviour:
   lines:
   - speakerName: Pip
     text: Now i need some feather!
-    emote: 0
+    emote: 3
   - speakerName: Meep
     text: aLRIGHT
-    emote: 0
+    emote: 1

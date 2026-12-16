@@ -22,7 +22,7 @@ MonoBehaviour:
     emote: 0
   - speakerName: Meep
     text: HALLOOO
-    emote: 0
+    emote: 1
   - speakerName: Pip
     text: Could you get me 1 berry?
-    emote: 0
+    emote: 5

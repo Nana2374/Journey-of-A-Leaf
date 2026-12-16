@@ -19,4 +19,4 @@ MonoBehaviour:
   lines:
   - speakerName: Pip
     text: Hi im Pip!
-    emote: 0
+    emote: 1

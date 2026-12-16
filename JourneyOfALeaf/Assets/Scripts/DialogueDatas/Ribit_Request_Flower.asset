@@ -19,10 +19,10 @@ MonoBehaviour:
   lines:
   - speakerName: Ribit
     text: Can you get me another thing?
-    emote: 0
+    emote: 5
   - speakerName: Ribit
     text: Flower!
-    emote: 0
+    emote: 1
   - speakerName: Meep
     text: I will go get it
     emote: 0

@@ -19,4 +19,4 @@ MonoBehaviour:
   lines:
   - speakerName: Monsieur Cici
     text: 'Bonjour, petit ami~ '
-    emote: 0
+    emote: 1
