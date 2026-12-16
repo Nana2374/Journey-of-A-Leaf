@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Audio;
 
 // Handles all dialogue sounds: per-letter voice blips and emote SFX.
 // DialogueManager just tells this script what to play.
@@ -24,6 +25,13 @@ public class DialogueAudio : MonoBehaviour
     [Header("Emotes")]
     [SerializeField] private AudioSource emoteSource;
     [SerializeField] private EmoteSfx[] emoteSfx;
+
+    [Header("Mixer Snapshots")]
+    [Tooltip("Normal mix, restored when dialogue ends")]
+    [SerializeField] private AudioMixerSnapshot normalSnapshot;
+    [Tooltip("Quieter music/ambient/SFX mix used during dialogue")]
+    [SerializeField] private AudioMixerSnapshot dialogueSnapshot;
+    [SerializeField] private float fadeTime = 0.5f;
 
     private readonly Dictionary<char, AudioClip> letterLookup = new Dictionary<char, AudioClip>();
 
@@ -63,6 +71,16 @@ public class DialogueAudio : MonoBehaviour
         // so letters don't pile up and blend together (e.g. "s" + "h" sounding like "sh")
         voiceSource.clip = clip;
         voiceSource.Play();
+    }
+
+    public void EnterDialogueMix()
+    {
+        if (dialogueSnapshot != null) dialogueSnapshot.TransitionTo(fadeTime);
+    }
+
+    public void ExitDialogueMix()
+    {
+        if (normalSnapshot != null) normalSnapshot.TransitionTo(fadeTime);
     }
 
     public void PlayEmote(DialogueEmote emote)

@@ -8437,6 +8437,12 @@ PrefabInstance:
       propertyPath: m_audioClip
       value: 
       objectReference: {fileID: 8300000, guid: 45062bd408515204b8ae579c76ed0a6a, type: 3}
+    - target: {fileID: 1724288292668214766, guid: 4b122d9154a5a4f4a8a737d22e5fb5f0,
+        type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: -9188954716786121547, guid: cf9d1b1ee56d8104f8c006aefa994f9d,
+        type: 2}
     - target: {fileID: 1730729945111608897, guid: 4b122d9154a5a4f4a8a737d22e5fb5f0,
         type: 3}
       propertyPath: m_IsActive

@@ -49,12 +49,12 @@ MonoBehaviour:
   speakerNameText: {fileID: 0}
   dialogueText: {fileID: 0}
   dialogueAudio: {fileID: 9074350178257665172}
-  defaultCharactersPerSecond: 30
-  commaPause: 0.12
+  defaultCharactersPerSecond: 40
+  commaPause: 0.1
   sentencePause: 0.3
-  firstLettersPerWord: 1
-  blipEveryNLettersAfter: 3
-  wordGapPause: 0.05
+  firstLettersPerWord: 3
+  blipEveryNLettersAfter: 4
+  wordGapPause: 0.01
   questKeywords:
   - berry
   - flower
@@ -155,6 +155,10 @@ MonoBehaviour:
   - emote: 5
     clip: {fileID: 8300000, guid: d15a215313075ec41b40af100bad190a, type: 3}
     volume: 0
+  normalSnapshot: {fileID: 24500006, guid: cf9d1b1ee56d8104f8c006aefa994f9d, type: 2}
+  dialogueSnapshot: {fileID: -1628302787583015371, guid: cf9d1b1ee56d8104f8c006aefa994f9d,
+    type: 2}
+  fadeTime: 0.5
 --- !u!82 &5769327527347594322
 AudioSource:
   m_ObjectHideFlags: 0
@@ -164,7 +168,8 @@ AudioSource:
   m_GameObject: {fileID: 6216199987525440386}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -6339225950336718845, guid: cf9d1b1ee56d8104f8c006aefa994f9d,
+    type: 2}
   m_audioClip: {fileID: 8300000, guid: 13727c10957b836479a7163fad78f49f, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -260,7 +265,8 @@ AudioSource:
   m_GameObject: {fileID: 6216199987525440386}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -6339225950336718845, guid: cf9d1b1ee56d8104f8c006aefa994f9d,
+    type: 2}
   m_audioClip: {fileID: 8300000, guid: 170053159903c874189c7d8abdbc6ca0, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1

@@ -109,6 +109,8 @@ public class DialogueManager : MonoBehaviour
 
         dialoguePanel.SetActive(true);
         SetHudVisible(false);
+        if (dialogueAudio != null)
+            dialogueAudio.EnterDialogueMix();
         ShowCurrentLine();
     }
 
@@ -216,6 +218,8 @@ public class DialogueManager : MonoBehaviour
         FinishTyping();
         dialoguePanel.SetActive(false);
         SetHudVisible(true);
+        if (dialogueAudio != null)
+            dialogueAudio.ExitDialogueMix();
 
         Action callback = onComplete;
         currentDialogue = null;
