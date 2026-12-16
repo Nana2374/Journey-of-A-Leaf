@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Cici_Request
   m_EditorClassIdentifier: 
   voiceClip: {fileID: 0}
-  voicePitch: 0.9
+  voicePitch: 0.95
   pitchVariation: 0.1
   charactersPerSecond: 30
   lines:
