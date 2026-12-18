@@ -136,6 +136,31 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 25122d00c7f45014db40024b9003e096, type: 3}
   - {fileID: 8300000, guid: eca29642879c63e4598de30ed7ea99c5, type: 3}
   - {fileID: 8300000, guid: 13727c10957b836479a7163fad78f49f, type: 3}
+  - {fileID: 8300000, guid: a73464c3b850e7046a14a9dc6bc08ebd, type: 3}
+  - {fileID: 8300000, guid: 51bb8b6f6524f1648946e4cf737e8c23, type: 3}
+  - {fileID: 8300000, guid: c97112610fb7ebb439bb860ff951c1f6, type: 3}
+  - {fileID: 8300000, guid: d355d6d4a64cbda47aef6b3d5c79289f, type: 3}
+  - {fileID: 8300000, guid: 1f34a6f82d4629747943ce440eabf1b3, type: 3}
+  - {fileID: 8300000, guid: 6615725da04c9654d993d2edbbd12ec3, type: 3}
+  - {fileID: 8300000, guid: 1a51f2dd0cee5ea468847bc1901ace20, type: 3}
+  - {fileID: 8300000, guid: 0f2da897b3cf3ed408d8a85810376c53, type: 3}
+  - {fileID: 8300000, guid: dd9b41a5f82664a479d98673b41881f8, type: 3}
+  - {fileID: 8300000, guid: ff00ac401bdb48347b8bb790344426da, type: 3}
+  - {fileID: 8300000, guid: 3c1daaf75707d9a428eef612332b450b, type: 3}
+  - {fileID: 8300000, guid: 9ac51fb4cb525db49af75a1e989b332a, type: 3}
+  - {fileID: 8300000, guid: a9b4d4ba558aa704d8bcc6ef5b495d8d, type: 3}
+  - {fileID: 8300000, guid: 333d936b4c1eefc40b7eab98e2d0cdf7, type: 3}
+  - {fileID: 8300000, guid: a4450e0b5737c154d81d4c53dd6d6b8a, type: 3}
+  - {fileID: 8300000, guid: 23b60b1118f7924468189d10b5830d9e, type: 3}
+  - {fileID: 8300000, guid: 0888626835645f7459fdf01dee28794e, type: 3}
+  - {fileID: 8300000, guid: 39652eb61ebdd2143a25405dcd692d5b, type: 3}
+  - {fileID: 8300000, guid: ebe625895e8b2574ca7e1158a1fe47ba, type: 3}
+  - {fileID: 8300000, guid: f76cbeb3c291cb7428457c2e56441e01, type: 3}
+  - {fileID: 8300000, guid: 426bd5c1a0d80714e984e9661a5f2b2a, type: 3}
+  - {fileID: 8300000, guid: 1cc71880db71bde4db495e97927ce8ac, type: 3}
+  - {fileID: 8300000, guid: 1ee010999d695c744a32a9d15c51625a, type: 3}
+  - {fileID: 8300000, guid: 04da3755270b67347a4aa9edf754f080, type: 3}
+  - {fileID: 8300000, guid: 7356c45aadb05424abad7f2cc6c3b063, type: 3}
   defaultVoiceClip: {fileID: 8300000, guid: 13727c10957b836479a7163fad78f49f, type: 3}
   voiceSource: {fileID: 5769327527347594322}
   emoteSource: {fileID: 2872762439794589656}

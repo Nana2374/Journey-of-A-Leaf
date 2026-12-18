@@ -187,7 +187,11 @@ public class DialogueManager : MonoBehaviour
                 bool onBeat = (lettersIntoWord - firstLettersPerWord) % blipEveryNLettersAfter == 0;
 
                 if ((inFirstLetters || onBeat) && dialogueAudio != null)
-                    dialogueAudio.PlayLetter(c, currentDialogue);
+                {
+                    // Next visible character (rich-text tags aren't in characterInfo)
+                    char next = i + 1 < total ? dialogueText.textInfo.characterInfo[i + 1].character : '\0';
+                    dialogueAudio.PlayLetter(c, next, currentDialogue);
+                }
             }
 
             float wait = delay;

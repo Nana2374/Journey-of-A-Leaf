@@ -16,7 +16,7 @@ public class DialogueAudio : MonoBehaviour
     }
 
     [Header("Voice")]
-    [Tooltip("Drag all your letter recordings here, in any order. Each clip is matched by the FIRST character of its file name (a.wav -> A, b_sfx.wav -> B).")]
+    [Tooltip("Drag all your letter recordings here, in any order. The FIRST character of the file name is the letter. Names ending in _ii (b_ii) are the 'ii' version, used when the next letter is e or i. Any other name (b, baa) is the normal version.")]
     [SerializeField] private AudioClip[] letterClips;
     [Tooltip("Fallback blip for letters with no clip, or if letterClips is empty")]
     [SerializeField] private AudioClip defaultVoiceClip;
@@ -34,6 +34,7 @@ public class DialogueAudio : MonoBehaviour
     [SerializeField] private float fadeTime = 0.5f;
 
     private readonly Dictionary<char, AudioClip> letterLookup = new Dictionary<char, AudioClip>();
+    private readonly Dictionary<char, AudioClip> letterLookupIi = new Dictionary<char, AudioClip>();
 
     private void Awake()
     {
@@ -43,25 +44,39 @@ public class DialogueAudio : MonoBehaviour
     private void BuildLetterLookup()
     {
         letterLookup.Clear();
+        letterLookupIi.Clear();
         if (letterClips == null) return;
 
         foreach (AudioClip clip in letterClips)
         {
             if (clip == null || string.IsNullOrEmpty(clip.name)) continue;
-            char key = char.ToLowerInvariant(clip.name.Trim()[0]);
-            letterLookup[key] = clip;
+
+            string name = clip.name.Trim().ToLowerInvariant();
+            char key = name[0];
+
+            if (name.EndsWith("_ii"))
+                letterLookupIi[key] = clip;
+            else
+                letterLookup[key] = clip;
         }
     }
 
     // Plays the recorded sound for this letter using the NPC's pitch settings
-    public void PlayLetter(char letter, DialogueData voice)
+    // nextChar = the character right after this letter in the text ('\0' if none).
+    // If it's e or i, the "_ii" version of this letter is used.
+    public void PlayLetter(char letter, char nextChar, DialogueData voice)
     {
         if (voiceSource == null || voice == null) return;
 
-        // Recorded sound for this letter, otherwise the default clip (may be empty = silent)
-        AudioClip clip;
-        if (!letterLookup.TryGetValue(char.ToLowerInvariant(letter), out clip))
-            clip = defaultVoiceClip;
+        char key = char.ToLowerInvariant(letter);
+        char next = char.ToLowerInvariant(nextChar);
+        bool useIi = next == 'e' || next == 'i';
+
+        // 1) _ii clip if the next letter is e/i, 2) normal clip, 3) default clip (may be empty = silent)
+        AudioClip clip = null;
+        if (useIi) letterLookupIi.TryGetValue(key, out clip);
+        if (clip == null) letterLookup.TryGetValue(key, out clip);
+        if (clip == null) clip = defaultVoiceClip;
         if (clip == null) return;
 
         float variation = UnityEngine.Random.Range(-voice.pitchVariation, voice.pitchVariation);
