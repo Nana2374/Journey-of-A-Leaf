@@ -9,7 +9,8 @@ public enum DialogueEmote
     Confused,
     Idea,
     Shock,
-    Thinking
+    Thinking,
+    Blush // added last so existing dialogue assets and the DialogueAudio list keep their values
 }
 
 // DATA ASSET. Create one per conversation via:
@@ -23,7 +24,7 @@ public class DialogueData : ScriptableObject
         public string speakerName;
         [TextArea(2, 4)] public string text;
 
-        [Tooltip("Played once when this line starts. Looked up in DialogueManager's emote list.")]
+        [Tooltip("Played once when this line starts: the sound is looked up in DialogueAudio's emote list, and the NPC plays the matching emote animation (if it has one).")]
         public DialogueEmote emote = DialogueEmote.None;
     }
 

@@ -1,7 +1,11 @@
 using UnityEngine;
 
+// Values must match the EmoteId conditions on the Entry transitions inside the Emotes sub-state machine.
+public enum NPCEmote { None = 0, Happy = 1, Blush = 2, Confused = 3, Shock = 4, Think = 5 }
+
 /// Owns the NPC's Animator.
-/// Animator parameters: Wave (Trigger), Look (Trigger), PlayerClose (Bool), IsChatting (Bool), ChatIndex (Int)
+/// Animator parameters: Wave (Trigger), Look (Trigger), PlayerClose (Bool), IsChatting (Bool), ChatIndex (Int),
+///                      PlayEmote (Trigger), EmoteId (Int)
 public class NPCAnimationController : MonoBehaviour
 {
     [SerializeField] private Animator animator;
@@ -27,6 +31,8 @@ public class NPCAnimationController : MonoBehaviour
     private static readonly int PlayerCloseHash = Animator.StringToHash("PlayerClose");
     private static readonly int IsChattingHash = Animator.StringToHash("IsChatting");
     private static readonly int ChatIndexHash = Animator.StringToHash("ChatIndex");
+    private static readonly int PlayEmoteHash = Animator.StringToHash("PlayEmote");
+    private static readonly int EmoteIdHash = Animator.StringToHash("EmoteId");
 
     private Transform player;
     private Quaternion startRotation;
@@ -106,7 +112,34 @@ public class NPCAnimationController : MonoBehaviour
         if (!isChatting || animator == null) return;
         isChatting = false;
         animator.SetBool(IsChattingHash, false);
+        StopEmote(); // end any held emote loop before the goodbye wave
         animator.SetTrigger(WaveHash); // goodbye wave
+    }
+
+    // ---------- Emotes ----------
+
+    // Starts an emote. The id must be set BEFORE the trigger so the Entry transitions see it.
+    public void PlayEmote(NPCEmote emote)
+    {
+        PlayEmote((int)emote);
+    }
+
+    // int overload so it can also be called from UnityEvents / Inspector buttons
+    public void PlayEmote(int emoteId)
+    {
+        if (animator == null) return;
+        if (emoteId == 0) { StopEmote(); return; }
+
+        animator.SetInteger(EmoteIdHash, emoteId);
+        animator.SetTrigger(PlayEmoteHash);
+    }
+
+    // Ends a held emote: the loop state exits when EmoteId returns to 0
+    public void StopEmote()
+    {
+        if (animator == null) return;
+        animator.ResetTrigger(PlayEmoteHash);
+        animator.SetInteger(EmoteIdHash, 0);
     }
 
     private void PickChatVariant()

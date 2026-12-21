@@ -39,6 +39,9 @@ public class DialogueManager : MonoBehaviour
     [Tooltip("e.g. movement buttons, interact prompt - anything that shouldn't be usable mid-conversation")]
     [SerializeField] private GameObject[] hudToHideDuringDialogue;
 
+    // Raised every time a line is displayed (including the first line of a dialogue)
+    public event Action<DialogueData.Line> OnLineShown;
+
     private DialogueData currentDialogue;
     private int currentLineIndex;
     private Action onComplete;
@@ -147,6 +150,8 @@ public class DialogueManager : MonoBehaviour
 
         if (dialogueAudio != null)
             dialogueAudio.PlayEmote(line.emote);
+
+        OnLineShown?.Invoke(line);
 
         if (typingRoutine != null) StopCoroutine(typingRoutine);
         typingRoutine = StartCoroutine(TypeLine());

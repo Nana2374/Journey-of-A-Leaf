@@ -22,6 +22,7 @@ public class NPCController : MonoBehaviour
     private bool currentStepOffered = false; // has the CURRENT step been formally offered/activated
 
     private int dialogueToken;
+    private NPCEmote currentEmote = NPCEmote.None;
 
     public string DisplayName => string.IsNullOrEmpty(npcDisplayName) ? name : npcDisplayName;
     public string QuestTitle => request != null ? request.questTitle : "";
@@ -190,11 +191,55 @@ public class NPCController : MonoBehaviour
         int token = ++dialogueToken;
         npcAnimation?.StartChat();
 
+        // Subscribe BEFORE StartDialogue: the first line is shown immediately
+        DialogueManager.Instance.OnLineShown -= HandleLineShown;
+        DialogueManager.Instance.OnLineShown += HandleLineShown;
+
         DialogueManager.Instance.StartDialogue(dialogue, () =>
         {
+            DialogueManager.Instance.OnLineShown -= HandleLineShown;
             onDone?.Invoke();                                   // may start another dialogue
-            if (token == dialogueToken) npcAnimation?.EndChat(); // nothing newer started, so chat is over
+            if (token == dialogueToken)                         // nothing newer started, so chat is over
+            {
+                npcAnimation?.EndChat();
+                currentEmote = NPCEmote.None;
+            }
         });
+    }
+
+    // Plays the NPC's emote animation for each dialogue line
+    private void HandleLineShown(DialogueData.Line line)
+    {
+        if (npcAnimation == null) return;
+
+        NPCEmote emote = ToNPCEmote(line.emote);
+        if (emote == currentEmote) return; // same emote: let it keep holding
+
+        currentEmote = emote;
+        if (emote == NPCEmote.None) npcAnimation.StopEmote();
+        else npcAnimation.PlayEmote(emote);
+    }
+
+    // DialogueEmote (what you pick on a dialogue line) -> NPCEmote (what the Animator has).
+    // Emotes with no NPC animation return None. Never send an id the Animator has no Entry
+    // transition for: it would fall into the sub-state machine's default state.
+    private static NPCEmote ToNPCEmote(DialogueEmote emote)
+    {
+        switch (emote)
+        {
+            case DialogueEmote.Happy: return NPCEmote.Happy;
+            case DialogueEmote.Blush: return NPCEmote.Blush;
+            case DialogueEmote.Confused: return NPCEmote.Confused;
+            case DialogueEmote.Shock: return NPCEmote.Shock;
+            case DialogueEmote.Thinking: return NPCEmote.Think;
+            default: return NPCEmote.None; // None, Idea (no animation yet)
+        }
+    }
+
+    private void OnDisable()
+    {
+        if (DialogueManager.Instance != null)
+            DialogueManager.Instance.OnLineShown -= HandleLineShown;
     }
 
 }
