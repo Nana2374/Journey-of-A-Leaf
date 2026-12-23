@@ -231,7 +231,9 @@ public class NPCController : MonoBehaviour
             case DialogueEmote.Blush: return NPCEmote.Blush;
             case DialogueEmote.Confused: return NPCEmote.Confused;
             case DialogueEmote.Shock: return NPCEmote.Shock;
-            case DialogueEmote.Thinking: return NPCEmote.Think;
+            case DialogueEmote.Think: return NPCEmote.Think;
+            case DialogueEmote.Idea: return NPCEmote.Idea;
+            case DialogueEmote.Sad: return NPCEmote.Sad;
             default: return NPCEmote.None; // None, Idea (no animation yet)
         }
     }

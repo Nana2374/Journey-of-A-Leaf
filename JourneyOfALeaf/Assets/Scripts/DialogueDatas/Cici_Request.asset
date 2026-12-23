@@ -21,13 +21,13 @@ MonoBehaviour:
     text: 'That top hat...that bow tie...
 
 '
-    emote: 5
+    emote: 6
   - speakerName: Meep
     text: Oh my GOODNESS! You're Monsieur Cici! I have your Seed-D at home!
     emote: 4
   - speakerName: Monsieur Cici
     text: Oui~ Tis I, Monsieur Cici! Always happy to meet a fan~
-    emote: 3
+    emote: 5
   - speakerName: Monsieur Cici
     text: Say, could you get me a berry? Feeling a little peckish~
-    emote: 5
+    emote: 2

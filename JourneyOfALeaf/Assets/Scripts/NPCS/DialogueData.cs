@@ -6,11 +6,12 @@ public enum DialogueEmote
 {
     None,
     Happy,
+    Think,
     Confused,
-    Idea,
     Shock,
-    Thinking,
-    Blush // added last so existing dialogue assets and the DialogueAudio list keep their values
+    Idea,
+    Blush,
+    Sad, // added last so existing dialogue assets and the DialogueAudio list keep their values
 }
 
 // DATA ASSET. Create one per conversation via:

@@ -1,7 +1,10 @@
 using UnityEngine;
 
 // Values must match the EmoteId conditions on the Entry transitions inside the Emotes sub-state machine.
-public enum NPCEmote { None = 0, Happy = 1, Blush = 2, Confused = 3, Shock = 4, Think = 5 }
+public enum NPCEmote
+{
+    None = 0, Happy = 1, Blush = 2, Confused = 3, Shock = 4, Think = 5, Idea = 6, Sad = 7
+}
 
 /// Owns the NPC's Animator.
 /// Animator parameters: Wave (Trigger), Look (Trigger), PlayerClose (Bool), IsChatting (Bool), ChatIndex (Int),
