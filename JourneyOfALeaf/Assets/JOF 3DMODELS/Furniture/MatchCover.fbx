@@ -1,0 +1,451 @@
+; FBX 7.7.0 project file
+; ----------------------------------------------------
+
+FBXHeaderExtension:  {
+	FBXHeaderVersion: 1004
+	FBXVersion: 7700
+	CreationTimeStamp:  {
+		Version: 1000
+		Year: 2026
+		Month: 12
+		Day: 27
+		Hour: 23
+		Minute: 0
+		Second: 41
+		Millisecond: 526
+	}
+	Creator: "FBX SDK/FBX Plugins version 2020.3.6"
+	OtherFlags:  {
+		TCDefinition: 127
+	}
+	SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
+		Type: "UserData"
+		Version: 100
+		MetaData:  {
+			Version: 100
+			Title: ""
+			Subject: ""
+			Author: ""
+			Keywords: ""
+			Revision: ""
+			Comment: ""
+		}
+		Properties70:  {
+			P: "DocumentUrl", "KString", "Url", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Furnitures\FBX\MatchCover.fbx"
+			P: "SrcDocumentUrl", "KString", "Url", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Furnitures\FBX\MatchCover.fbx"
+			P: "Original", "Compound", "", ""
+			P: "Original|ApplicationVendor", "KString", "", "", "Autodesk"
+			P: "Original|ApplicationName", "KString", "", "", "Maya"
+			P: "Original|ApplicationVersion", "KString", "", "", "2025"
+			P: "Original|DateTime_GMT", "DateTime", "", "", "27/12/2026 15:00:41.526"
+			P: "Original|FileName", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Furnitures\FBX\MatchCover.fbx"
+			P: "LastSaved", "Compound", "", ""
+			P: "LastSaved|ApplicationVendor", "KString", "", "", "Autodesk"
+			P: "LastSaved|ApplicationName", "KString", "", "", "Maya"
+			P: "LastSaved|ApplicationVersion", "KString", "", "", "2025"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "27/12/2026 15:00:41.526"
+			P: "Original|ApplicationActiveProject", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Furnitures\FBX"
+			P: "Original|ApplicationNativeFile", "KString", "", "", "C:\Users\Diann\OneDrive - Nanyang Technological University\Desktop\Assets-JourneyOfLeaf\JOAL_Assets\assets\Furnitures\UV\Furniture_UV_V09.ma"
+		}
+	}
+}
+GlobalSettings:  {
+	Version: 1000
+	Properties70:  {
+		P: "UpAxis", "int", "Integer", "",1
+		P: "UpAxisSign", "int", "Integer", "",1
+		P: "FrontAxis", "int", "Integer", "",2
+		P: "FrontAxisSign", "int", "Integer", "",1
+		P: "CoordAxis", "int", "Integer", "",0
+		P: "CoordAxisSign", "int", "Integer", "",1
+		P: "OriginalUpAxis", "int", "Integer", "",1
+		P: "OriginalUpAxisSign", "int", "Integer", "",1
+		P: "UnitScaleFactor", "double", "Number", "",1
+		P: "OriginalUnitScaleFactor", "double", "Number", "",1
+		P: "AmbientColor", "ColorRGB", "Color", "",0,0,0
+		P: "DefaultCamera", "KString", "", "", "Producer Perspective"
+		P: "TimeMode", "enum", "", "",11
+		P: "TimeProtocol", "enum", "", "",2
+		P: "SnapOnFrameMode", "enum", "", "",0
+		P: "TimeSpanStart", "KTime", "Time", "",0
+		P: "TimeSpanStop", "KTime", "Time", "",192442325000
+		P: "CustomFrameRate", "double", "Number", "",-1
+		P: "TimeMarker", "Compound", "", ""
+		P: "CurrentTimeMarker", "int", "Integer", "",-1
+	}
+}
+
+; Documents Description
+;------------------------------------------------------------------
+
+Documents:  {
+	Count: 1
+	Document: 2497848769616, "", "Scene" {
+		Properties70:  {
+			P: "SourceObject", "object", "", ""
+			P: "ActiveAnimStackName", "KString", "", "", "Take 001"
+		}
+		RootNode: 0
+	}
+}
+
+; Document References
+;------------------------------------------------------------------
+
+References:  {
+}
+
+; Object definitions
+;------------------------------------------------------------------
+
+Definitions:  {
+	Version: 100
+	Count: 6
+	ObjectType: "GlobalSettings" {
+		Count: 1
+	}
+	ObjectType: "Geometry" {
+		Count: 1
+		PropertyTemplate: "FbxMesh" {
+			Properties70:  {
+				P: "Color", "ColorRGB", "Color", "",0.8,0.8,0.8
+				P: "BBoxMin", "Vector3D", "Vector", "",0,0,0
+				P: "BBoxMax", "Vector3D", "Vector", "",0,0,0
+				P: "Primary Visibility", "bool", "", "",1
+				P: "Casts Shadows", "bool", "", "",1
+				P: "Receive Shadows", "bool", "", "",1
+			}
+		}
+	}
+	ObjectType: "Material" {
+		Count: 1
+		PropertyTemplate: "FbxSurfaceMaterial" {
+			Properties70:  {
+				P: "ShadingModel", "KString", "", "", "Unknown"
+				P: "MultiLayer", "bool", "", "",0
+			}
+		}
+	}
+	ObjectType: "Implementation" {
+		Count: 1
+		PropertyTemplate: "FbxImplementation" {
+			Properties70:  {
+				P: "ShaderLanguage", "KString", "", "", "MentalRaySL"
+				P: "ShaderLanguageVersion", "KString", "", "", ""
+				P: "RenderAPI", "KString", "", "", "MentalRay"
+				P: "RenderAPIVersion", "KString", "", "", ""
+				P: "RootBindingName", "KString", "", "", ""
+				P: "Constants", "Compound", "", ""
+			}
+		}
+	}
+	ObjectType: "BindingTable" {
+		Count: 1
+		PropertyTemplate: "FbxBindingTable" {
+			Properties70:  {
+				P: "TargetName", "KString", "", "", ""
+				P: "TargetType", "KString", "", "", ""
+				P: "CodeAbsoluteURL", "KString", "XRefUrl", "", ""
+				P: "CodeRelativeURL", "KString", "XRefUrl", "", ""
+				P: "CodeTAG", "KString", "", "", "shader"
+				P: "DescAbsoluteURL", "KString", "XRefUrl", "", ""
+				P: "DescRelativeURL", "KString", "XRefUrl", "", ""
+				P: "DescTAG", "KString", "", "", "shader"
+			}
+		}
+	}
+	ObjectType: "Model" {
+		Count: 1
+		PropertyTemplate: "FbxNode" {
+			Properties70:  {
+				P: "QuaternionInterpolate", "enum", "", "",0
+				P: "RotationOffset", "Vector3D", "Vector", "",0,0,0
+				P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingOffset", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationActive", "bool", "", "",0
+				P: "TranslationMin", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMax", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMinX", "bool", "", "",0
+				P: "TranslationMinY", "bool", "", "",0
+				P: "TranslationMinZ", "bool", "", "",0
+				P: "TranslationMaxX", "bool", "", "",0
+				P: "TranslationMaxY", "bool", "", "",0
+				P: "TranslationMaxZ", "bool", "", "",0
+				P: "RotationOrder", "enum", "", "",0
+				P: "RotationSpaceForLimitOnly", "bool", "", "",0
+				P: "RotationStiffnessX", "double", "Number", "",0
+				P: "RotationStiffnessY", "double", "Number", "",0
+				P: "RotationStiffnessZ", "double", "Number", "",0
+				P: "AxisLen", "double", "Number", "",10
+				P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+				P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+				P: "RotationActive", "bool", "", "",0
+				P: "RotationMin", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMax", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMinX", "bool", "", "",0
+				P: "RotationMinY", "bool", "", "",0
+				P: "RotationMinZ", "bool", "", "",0
+				P: "RotationMaxX", "bool", "", "",0
+				P: "RotationMaxY", "bool", "", "",0
+				P: "RotationMaxZ", "bool", "", "",0
+				P: "InheritType", "enum", "", "",0
+				P: "ScalingActive", "bool", "", "",0
+				P: "ScalingMin", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingMax", "Vector3D", "Vector", "",1,1,1
+				P: "ScalingMinX", "bool", "", "",0
+				P: "ScalingMinY", "bool", "", "",0
+				P: "ScalingMinZ", "bool", "", "",0
+				P: "ScalingMaxX", "bool", "", "",0
+				P: "ScalingMaxY", "bool", "", "",0
+				P: "ScalingMaxZ", "bool", "", "",0
+				P: "GeometricTranslation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricRotation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricScaling", "Vector3D", "Vector", "",1,1,1
+				P: "MinDampRangeX", "double", "Number", "",0
+				P: "MinDampRangeY", "double", "Number", "",0
+				P: "MinDampRangeZ", "double", "Number", "",0
+				P: "MaxDampRangeX", "double", "Number", "",0
+				P: "MaxDampRangeY", "double", "Number", "",0
+				P: "MaxDampRangeZ", "double", "Number", "",0
+				P: "MinDampStrengthX", "double", "Number", "",0
+				P: "MinDampStrengthY", "double", "Number", "",0
+				P: "MinDampStrengthZ", "double", "Number", "",0
+				P: "MaxDampStrengthX", "double", "Number", "",0
+				P: "MaxDampStrengthY", "double", "Number", "",0
+				P: "MaxDampStrengthZ", "double", "Number", "",0
+				P: "PreferedAngleX", "double", "Number", "",0
+				P: "PreferedAngleY", "double", "Number", "",0
+				P: "PreferedAngleZ", "double", "Number", "",0
+				P: "LookAtProperty", "object", "", ""
+				P: "UpVectorProperty", "object", "", ""
+				P: "Show", "bool", "", "",1
+				P: "NegativePercentShapeSupport", "bool", "", "",1
+				P: "DefaultAttributeIndex", "int", "Integer", "",-1
+				P: "Freeze", "bool", "", "",0
+				P: "LODBox", "bool", "", "",0
+				P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+				P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+				P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+				P: "Visibility", "Visibility", "", "A",1
+				P: "Visibility Inheritance", "Visibility Inheritance", "", "",1
+			}
+		}
+	}
+}
+
+; Object properties
+;------------------------------------------------------------------
+
+Objects:  {
+	Geometry: 2497802009088, "Geometry::", "Mesh" {
+		Vertices: *120 {
+			a: -4.57326126098633,1.19209289550781e-06,1.14417731761932,-4.57326126098633,13.9198703765869,1.14417994022369,4.57326698303223,1.19209289550781e-06,1.14417731761932,4.57326698303223,13.9198703765869,1.14417994022369,-4.28725051879883,1.19209289550781e-06,-1.43017578125,-4.57326126098633,1.19209289550781e-06,-1.14416837692261,-4.57326126098633,13.9198703765869,-1.14416790008545,-4.28725051879883,13.9198703765869,-1.43017530441284,4.57326698303223,1.19209289550781e-06,-1.14416837692261,4.28725433349609,1.19209289550781e-06,-1.43017578125,4.28725433349609,13.9198703765869,-1.43017530441284,4.57326698303223,13.9198703765869,-1.14416790008545,-4.72353553771973,-9.5367431640625e-07,1.29607367515564,4.72354125976562,-9.5367431640625e-07,1.29607737064362,4.72354125976562,13.9198684692383,1.29607462882996,-4.72353553771973,13.9198684692383,1.29607784748077,-4.43752861022949,13.9198684692383,-1.58208227157593,-4.72353553771973,13.9198684692383,-1.29607486724854,4.43753814697266,13.9198684692383,-1.58208227157593,4.72354125976562,13.9198684692383,-1.29607772827148,4.43753433227539,0,-1.58208131790161,4.72354125976562,0,-1.29607391357422,-4.43753242492676,0,-1.58208131790161,-4.72353553771973,0,-1.29607772827148,4.87561416625977,13.7779941558838,-1.26965713500977,4.87561416625977,0.141873836517334,-1.26965379714966,4.87561416625977,13.7779960632324,1.26965415477753,4.87561416625977,0.141873836517334,1.26965737342834,-4.87560844421387,0.141873836517334,-1.2696578502655,-4.87560844421387,13.7779960632324,-1.26965427398682,-4.87560844421387,0.141873836517334,1.26965367794037,-4.87560844421387,13.7779941558838,1.2696567773819,-4.28725051879883,-2.38418579101562e-07,1.43018424510956,-4.28725051879883,13.9198722839355,1.43018698692322,4.28725433349609,1.19209289550781e-06,1.43018555641174,4.28725433349609,13.9198703765869,1.43018698692322,-4.43752861022949,-9.5367431640625e-07,1.58208060264587,4.43753814697266,-9.5367431640625e-07,1.58208060264587,4.43753433227539,13.9198684692383,1.58208227157593,-4.43753242492676,13.9198684692383,1.58208227157593
+		} 
+		PolygonVertexIndex: *160 {
+			a: 4,5,23,-23,5,4,7,-7,6,7,16,-18,8,9,20,-22,9,8,11,-11,10,11,19,-19,17,16,22,-24,18,19,21,-21,16,18,20,-23,25,24,26,-28,29,28,30,-32,7,4,9,-11,8,2,3,-12,6,1,0,-6,7,10,18,-17,9,4,22,-21,11,3,14,-20,2,8,21,-14,5,0,12,-24,1,6,17,-16,21,19,24,-26,19,14,26,-25,14,13,27,-27,13,21,25,-28,17,23,28,-30,23,12,30,-29,12,15,31,-31,15,17,29,-32,0,32,36,-13,32,0,1,-34,33,1,15,-40,34,2,13,-38,2,34,35,-4,3,35,38,-15,12,36,39,-16,37,13,14,-39,36,37,38,-40,32,33,35,-35,32,34,37,-37,35,33,39,-39
+		} 
+		Edges: *80 {
+			a: 73,53,79,71,49,65,0,1,2,3,5,6,7,9,10,11,12,13,14,15,17,18,19,21,22,23,104,88,25,27,29,31,32,34,66,70,74,78,45,47,48,50,52,54,81,83,36,85,37,89,38,39,97,99,40,101,41,105,42,43,112,113,114,118,119,122,123,124,126,127,129,130,133,134,137,143,144,146,149,151
+		} 
+		GeometryVersion: 124
+		LayerElementNormal: 0 {
+			Version: 102
+			Name: ""
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			Normals: *480 {
+				a: 1.65254093076328e-07,-0.999999940395355,7.68410700402455e-06,1.01383466244442e-05,-1,3.64014255183065e-07,8.79563231137581e-06,-1,1.14033809950342e-06,4.51031553438952e-07,-1,7.40138875698904e-06,0.707102596759796,-2.73774993786446e-08,0.707110941410065,0.707102596759796,-2.73775029313583e-08,0.707110941410065,0.707102596759796,-2.73774993786446e-08,0.707110941410065,0.707102596759796,-2.73775029313583e-08,0.707110941410065,-1.1830320545414e-05,1,-7.45466024909547e-07,-2.64410743966437e-07,0.999999940395355,-1.21235807455378e-05,-7.21628452993173e-07,1,-1.16241080831969e-05,-1.06339712147019e-05,1,-1.77994149908045e-06,-1.01383675428224e-05,-1,3.64029261845644e-07,-1.65256039963424e-07,-1,7.68410882301396e-06,-4.5103013235348e-07,-1,7.40139785193605e-06,-8.79569779499434e-06,-1,1.1403341204641e-06,-0.707100212574005,-1.80177028852313e-08,0.707113325595856,-0.70710027217865,-1.80177046615881e-08,0.707113325595856,-0.707100212574005,-1.80177028852313e-08,0.707113325595856,-0.70710027217865,-1.80177046615881e-08,0.707113325595856,2.64403809069336e-07,0.999999940395355,-1.21235807455378e-05,1.18303078124882e-05,1,-7.45460511097917e-07,1.06339030025993e-05,1,-1.77996014372184e-06,7.2164704079114e-07,1,-1.16240717034088e-05,-0.707107305526733,1.55937314616494e-07,-0.707106113433838,-0.707107305526733,1.55937314616494e-07,-0.707106113433838,-0.707107365131378,1.5593730040564e-07,-0.707106053829193,-0.707107365131378,1.55937314616494e-07,-0.707106173038483,0.707108080387115,-2.01138789179822e-07,-0.707105398178101,0.707108080387115,-2.01138789179822e-07,-0.707105398178101,0.70710813999176,-2.01138803390677e-07,-0.707105457782745,0.70710813999176,-2.01138803390677e-07,-0.707105457782745,0,-6.85117385046397e-08,-1,0,-6.85117385046397e-08,-1,0,-6.85117385046397e-08,-1,0,-6.85117385046397e-08,-1,1,-2.75418656769943e-08,0,1,-2.75418674533512e-08,0,1,-2.75418639006375e-08,0,1,-2.75418656769943e-08,0,-1,0,0,-0.999999940395355,0,0,-1,0,0,-1,0,0,0,-3.42558656996061e-08,1,0,-3.42558656996061e-08,1,0,-3.42558656996061e-08,1,
+0,-3.42558656996061e-08,1,-1,-5.12971745081359e-08,0,-1,-5.12971674027085e-08,0,-0.999999940395355,-5.12971674027085e-08,0,-1,-5.12971745081359e-08,0,1,-5.12972562205505e-08,0,0.999999940395355,-5.12972562205505e-08,0,1,-5.12972562205505e-08,0,1,-5.12972562205505e-08,0,-2.64410743966437e-07,0.999999940395355,-1.21235807455378e-05,2.64403809069336e-07,0.999999940395355,-1.21235807455378e-05,7.2164704079114e-07,1,-1.16240717034088e-05,-7.21628452993173e-07,1,-1.16241080831969e-05,-1.65256039963424e-07,-1,7.68410882301396e-06,1.65254093076328e-07,-0.999999940395355,7.68410700402455e-06,4.51031553438952e-07,-1,7.40138875698904e-06,-4.5103013235348e-07,-1,7.40139785193605e-06,1.18303078124882e-05,1,-7.45460511097917e-07,1.26924351206981e-05,0.999999940395355,0,1.26924369396875e-05,1,0,1.06339030025993e-05,1,-1.77996014372184e-06,-1.11059462142293e-05,-1,-1.95406045122581e-07,-1.01383675428224e-05,-1,3.64029261845644e-07,-8.79569779499434e-06,-1,1.1403341204641e-06,-1.1105947123724e-05,-1,-1.95406045122581e-07,1.01383466244442e-05,-1,3.64014255183065e-07,1.11059080154519e-05,-1,-1.95405249314717e-07,1.11059071059572e-05,-1,-1.95405235103863e-07,8.79563231137581e-06,-1,1.14033809950342e-06,-1.26924369396875e-05,0.999999940395355,0,-1.1830320545414e-05,1,-7.45466024909547e-07,-1.06339712147019e-05,1,-1.77994149908045e-06,-1.26924369396875e-05,1,0,0.171170741319656,-2.59254676393539e-07,-0.985241413116455,0.171170681715012,-2.59254647971829e-07,-0.985241293907166,0.171170711517334,-2.59254676393539e-07,-0.98524135351181,0.171170711517334,-2.59254704815248e-07,-0.9852414727211,0.682159781455994,0.731203138828278,-4.46800981990236e-07,0.682159781455994,0.731203138828278,-4.46800953568527e-07,0.682159781455994,0.731203079223633,-4.46800925146817e-07,0.682159781455994,0.731203138828278,-4.46800981990236e-07,0.171171471476555,2.10206437145644e-07,0.985241174697876,0.171171501278877,2.10206479778208e-07,0.985241293907166,0.171171501278877,2.10206465567353e-07,0.985241293907166,0.171171501278877,2.10206479778208e-07,0.985241293907166,
+0.682163000106812,-0.731200158596039,-1.34389125605594e-07,0.682163059711456,-0.731200098991394,-1.34389125605594e-07,0.682162940502167,-0.731200098991394,-1.34389111394739e-07,0.682163059711456,-0.731200098991394,-1.34389125605594e-07,-0.171170622110367,2.3122716186208e-07,-0.985241413116455,-0.171170607209206,2.31227147651225e-07,-0.985241413116455,-0.171170622110367,2.3122716186208e-07,-0.9852414727211,-0.171170622110367,2.3122713344037e-07,-0.985241413116455,-0.68216460943222,-0.731198668479919,-1.34389424033543e-07,-0.68216460943222,-0.731198608875275,-1.34389424033543e-07,-0.68216460943222,-0.731198608875275,-1.34389424033543e-07,-0.68216460943222,-0.731198668479919,-1.34389424033543e-07,-0.171171888709068,-2.59254647971829e-07,0.985241174697876,-0.171171903610229,-2.59254647971829e-07,0.985241174697876,-0.171171903610229,-2.59254647971829e-07,0.985241174697876,-0.171171888709068,-2.59254647971829e-07,0.985241174697876,-0.682161390781403,0.731201648712158,4.46801976750066e-07,-0.682161271572113,0.731201708316803,4.46801976750066e-07,-0.682161390781403,0.731201708316803,4.46802005171776e-07,-0.682161390781403,0.731201708316803,4.46801976750066e-07,3.47695345226384e-06,-1,-5.97780581301777e-06,2.24199425247207e-07,-0.999999940395355,-9.27361998037668e-06,4.7015953441587e-07,-1,-9.02440660865977e-06,3.47695345226384e-06,-0.999999940395355,-5.97780581301777e-06,0.707102000713348,1.35363350750595e-07,-0.707111537456512,0.707102060317993,1.3536333653974e-07,-0.707111537456512,0.707102000713348,1.35363350750595e-07,-0.707111537456512,0.707102060317993,1.3536333653974e-07,-0.707111537456512,-3.6211039855516e-07,1,1.48255885505932e-05,-1.11442386696581e-05,1,8.27613075671252e-06,-1.11442404886475e-05,1,8.27613075671252e-06,-1.17745514671697e-06,1,1.4330319572764e-05,-2.18917762140336e-07,-1,-9.32067723624641e-06,-7.10100948708714e-06,-1,-7.10106132828514e-06,-7.10100948708714e-06,-1,-7.10106223777984e-06,-7.39357176371414e-07,-1,-9.15282544156071e-06,-0.707100689411163,1.18819208694276e-07,-0.707112967967987,-0.707100629806519,1.18819201588849e-07,-0.707112908363342,
+-0.707100689411163,1.18819208694276e-07,-0.707112967967987,-0.707100629806519,1.18819201588849e-07,-0.707112908363342,6.31209331913851e-06,0.999999940395355,8.27613530418603e-06,3.69145396916792e-07,1,1.48255885505932e-05,8.18543071545719e-07,1,1.43303295772057e-05,6.31209377388586e-06,1,8.27613712317543e-06,-0.707107543945312,-2.39759543774198e-07,0.707105934619904,-0.707107543945312,-2.39759543774198e-07,0.707105994224548,-0.707107484340668,-2.39759543774198e-07,0.707105934619904,-0.707107484340668,-2.39759543774198e-07,0.707105934619904,0.707107186317444,1.29696445583249e-07,0.707106351852417,0.707107186317444,1.29696445583249e-07,0.707106292247772,0.707107245922089,1.29696445583249e-07,0.707106351852417,0.707107245922089,1.29696459794104e-07,0.707106411457062,0,-1.19895503303269e-07,1,0,-1.19895503303269e-07,1,0,-1.19895503303269e-07,1,0,-1.19895503303269e-07,1,8.10624527503023e-08,1.49869407550796e-07,-1,8.10624527503023e-08,1.49869407550796e-07,-1,8.1062445644875e-08,1.49869407550796e-07,-1,8.1062445644875e-08,1.49869407550796e-07,-1,2.24199425247207e-07,-0.999999940395355,-9.27361998037668e-06,-2.18917762140336e-07,-1,-9.32067723624641e-06,-7.39357176371414e-07,-1,-9.15282544156071e-06,4.7015953441587e-07,-1,-9.02440660865977e-06,3.69145396916792e-07,1,1.48255885505932e-05,-3.6211039855516e-07,1,1.48255885505932e-05,-1.17745514671697e-06,1,1.4330319572764e-05,8.18543071545719e-07,1,1.43303295772057e-05
+			} 
+			NormalsW: *160 {
+				a: 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+			} 
+		}
+		LayerElementUV: 0 {
+			Version: 101
+			Name: "map1"
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "IndexToDirect"
+			UV: *164 {
+				a: 0.0230319686233997,0.306348115205765,0.613008856773376,0.182755708694458,0.0426699817180634,0.315506607294083,0.988344728946686,0.00620593130588531,0.848523020744324,0.0397209823131561,0.0112476563081145,0.412303239107132,0.0230180565267801,0.424076229333878,0.22107620537281,0.315532565116882,0.0112587995827198,0.318118393421173,0.760522782802582,0.182700574398041,0.0050744297914207,0.311865478754044,0.0405433177947998,0.313605695962906,0.756315529346466,0.0397554934024811,0.0168320760130882,0.430327534675598,0.223167076706886,0.313629448413849,0.866973876953125,0.196602046489716,0.042620837688446,0.315510600805283,0.221118703484535,0.315533757209778,0.221092537045479,0.3486088514328,0.0425946116447449,0.34858575463295,0.221043363213539,0.348612993955612,0.0426371097564697,0.34858700633049,0.0405395328998566,0.313609749078751,0.223171308636665,0.313633501529694,0.0168473310768604,0.30009537935257,0.7328160405159,0.0397642850875854,0.00506182527169585,0.41855451464653,0.636508464813232,0.182746946811676,0.375932186841965,0.424118191003799,0.993888020515442,0.00621336698532104,0.38771653175354,0.318162828683853,0.861429929733276,0.196594476699829,0.640661954879761,0.182745337486267,0.37594610452652,0.306389778852463,0.387705355882645,0.412347942590714,0.866962194442749,0.196594774723053,0.382132053375244,0.300138503313065,0.988355934619904,0.00621313601732254,0.728662431240082,0.0397658348083496,0.393889755010605,0.418600827455521,0.223173812031746,0.350509792566299,0.993892312049866,0.196591436862946,0.393902361392975,0.311911523342133,0.0405419766902924,0.350486129522324,0.0405462384223938,0.350490123033524,0.861425399780273,0.0062166228890419,0.382116883993149,0.430370897054672,0.223170056939125,0.350513815879822,0.988348960876465,0.196599125862122,0.387716621160507,0.31816303730011,0.993881046772003,0.196599304676056,0.393902391195297,0.311911642551422,0.988360285758972,0.196591913700104,0.0112588023766875,0.318118244409561,0.861441850662231,0.196602582931519,0.00507452106103301,0.311865299940109,
+0.866969168186188,0.00620877742767334,0.387705385684967,0.412347823381424,0.393889784812927,0.418600708246231,0.861437082290649,0.00620859861373901,0.866957664489746,0.00621599704027176,0.0112476544454694,0.412303358316422,0.00506185321137309,0.41855463385582,0.993876814842224,0.00620530545711517,0.728715837001801,0.182712376117706,0.0230180807411671,0.424076408147812,0.640608549118042,0.039798766374588,0.0230319742113352,0.306347966194153,0.0168473646044731,0.300095230340958,0.732869446277618,0.182710826396942,0.636454820632935,0.0398003160953522,0.0168320722877979,0.43032768368721,0.375932216644287,0.42411807179451,0.852676808834076,0.039719432592392,0.375946134328842,0.30638986825943,0.756369054317474,0.18270206451416,0.760469257831573,0.0397539436817169,0.382132261991501,0.300138622522354,0.848576486110687,0.182667553424835,0.382116854190826,0.430370777845383,0.612955212593079,0.0398091077804565,0.852730214595795,0.182666063308716
+			} 
+			UVIndex: *160 {
+				a: 0,8,10,24,81,78,4,73,5,6,13,26,30,33,36,42,9,75,12,76,28,34,39,46,41,52,3,63,15,54,45,60,52,15,60,3,16,17,18,19,2,7,20,21,4,78,9,76,75,69,25,12,80,70,27,1,6,28,46,13,33,0,24,36,34,49,51,39,57,30,42,58,8,61,62,10,53,5,26,55,11,14,17,16,14,47,18,17,47,44,19,18,44,11,16,19,22,23,7,2,23,40,20,7,40,43,21,20,43,22,2,21,61,65,71,62,32,27,70,66,67,53,55,68,72,57,58,79,69,64,38,25,49,74,77,51,59,56,35,31,37,29,50,48,56,37,48,35,32,66,38,64,65,72,79,71,74,67,68,77
+			} 
+		}
+		LayerElementMaterial: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "AllSame"
+			ReferenceInformationType: "IndexToDirect"
+			Materials: *1 {
+				a: 0
+			} 
+		}
+		Layer: 0 {
+			Version: 100
+			LayerElement:  {
+				Type: "LayerElementNormal"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementMaterial"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementUV"
+				TypedIndex: 0
+			}
+		}
+	}
+	Model: 2493168070320, "Model::MatchCover", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationPivot", "Vector3D", "Vector", "",1.47228111039996e-06,0,1.61595080153038e-08
+			P: "ScalingPivot", "Vector3D", "Vector", "",1.47228111039996e-06,0,1.61595080153038e-08
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "currentUVSet", "KString", "", "U", "map1"
+		}
+		Shading: T
+		Culling: "CullingOff"
+	}
+	Material: 2497895203952, "Material::MAT_HomeSet_1", "" {
+		Version: 102
+		ShadingModel: "unknown"
+		MultiLayer: 0
+		Properties70:  {
+			P: "Maya", "Compound", "", ""
+			P: "Maya|TypeId", "int", "Integer", "",1398031443
+			P: "Maya|base", "float", "", "",1
+			P: "Maya|baseColor", "Vector3D", "Vector", "",1,1,0
+			P: "Maya|diffuseRoughness", "float", "", "",0
+			P: "Maya|specular", "float", "", "",1
+			P: "Maya|specularColor", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|specularRoughness", "float", "", "",0.5
+			P: "Maya|specularIOR", "float", "", "",1.5
+			P: "Maya|specularAnisotropy", "float", "", "",0
+			P: "Maya|specularRotation", "float", "", "",0
+			P: "Maya|metalness", "float", "", "",0
+			P: "Maya|transmission", "float", "", "",0
+			P: "Maya|transmissionColor", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|transmissionDepth", "float", "", "",0
+			P: "Maya|transmissionScatter", "Vector3D", "Vector", "",0,0,0
+			P: "Maya|transmissionScatterAnisotropy", "float", "", "",0
+			P: "Maya|transmissionDispersion", "float", "", "",0
+			P: "Maya|transmissionExtraRoughness", "float", "", "",0
+			P: "Maya|subsurface", "float", "", "",0
+			P: "Maya|subsurfaceColor", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|subsurfaceRadius", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|subsurfaceScale", "float", "", "",1
+			P: "Maya|subsurfaceAnisotropy", "float", "", "",0
+			P: "Maya|sheen", "float", "", "",0
+			P: "Maya|sheenColor", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|sheenRoughness", "float", "", "",0.3
+			P: "Maya|thinWalled", "bool", "", "",0
+			P: "Maya|coat", "float", "", "",0
+			P: "Maya|coatColor", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|coatRoughness", "float", "", "",0.1
+			P: "Maya|coatIOR", "float", "", "",1.5
+			P: "Maya|coatAnisotropy", "float", "", "",0
+			P: "Maya|coatRotation", "float", "", "",0
+			P: "Maya|coatNormal", "Vector3D", "Vector", "",0,0,0
+			P: "Maya|coatAffectColor", "float", "", "",0
+			P: "Maya|coatAffectRoughness", "float", "", "",0
+			P: "Maya|thinFilmThickness", "float", "", "",0
+			P: "Maya|thinFilmIOR", "float", "", "",1.5
+			P: "Maya|emission", "float", "", "",0
+			P: "Maya|emissionColor", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|opacity", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|normalCamera", "Vector3D", "Vector", "",1,1,1
+			P: "Maya|hardwareShader", "Vector3D", "Vector", "",0,0,0
+			P: "Maya|normalCameraUsedAs", "int", "Integer", "",0
+			P: "Maya|normalCameraFactor", "double", "Number", "",0
+		}
+	}
+	Implementation: 2497875917792, "Implementation::MAT_HomeSet_1_Implementation", "" {
+		Version: 100
+		Properties70:  {
+			P: "ShaderLanguage", "KString", "", "", "StandardSSL"
+			P: "ShaderLanguageVersion", "KString", "", "", "1.0.1"
+			P: "RenderAPI", "KString", "", "", "OSL"
+			P: "RootBindingName", "KString", "", "", "root"
+		}
+	}
+	BindingTable: 2497560358176, "BindingTable::root 36", "" {
+		Version: 100
+		Properties70:  {
+			P: "TargetName", "KString", "", "", "root"
+			P: "TargetType", "KString", "", "", "shader"
+		}
+		Entry: "Maya|specularIOR", "FbxPropertyEntry", "specular_IOR", "FbxSemanticEntry"
+		Entry: "Maya|emission", "FbxPropertyEntry", "emission", "FbxSemanticEntry"
+		Entry: "Maya|thinFilmThickness", "FbxPropertyEntry", "thin_film_thickness", "FbxSemanticEntry"
+		Entry: "Maya|coatAffectColor", "FbxPropertyEntry", "coat_affect_color", "FbxSemanticEntry"
+		Entry: "Maya|sheenColor", "FbxPropertyEntry", "sheen_color", "FbxSemanticEntry"
+		Entry: "Maya|hardwareShader", "FbxPropertyEntry", "hardwareShader", "FbxSemanticEntry"
+		Entry: "Maya|sheen", "FbxPropertyEntry", "sheen", "FbxSemanticEntry"
+		Entry: "Maya|transmissionDepth", "FbxPropertyEntry", "transmission_depth", "FbxSemanticEntry"
+		Entry: "Maya|transmissionColor", "FbxPropertyEntry", "transmission_color", "FbxSemanticEntry"
+		Entry: "Maya|specularColor", "FbxPropertyEntry", "specular_color", "FbxSemanticEntry"
+		Entry: "Maya|sheenRoughness", "FbxPropertyEntry", "sheen_roughness", "FbxSemanticEntry"
+		Entry: "Maya|metalness", "FbxPropertyEntry", "metalness", "FbxSemanticEntry"
+		Entry: "Maya|baseColor", "FbxPropertyEntry", "base_color", "FbxSemanticEntry"
+		Entry: "Maya|base", "FbxPropertyEntry", "base", "FbxSemanticEntry"
+		Entry: "Maya|coatNormal", "FbxPropertyEntry", "coat_normal", "FbxSemanticEntry"
+		Entry: "Maya|coatRoughness", "FbxPropertyEntry", "coat_roughness", "FbxSemanticEntry"
+		Entry: "Maya|transmissionExtraRoughness", "FbxPropertyEntry", "transmission_extra_roughness", "FbxSemanticEntry"
+		Entry: "Maya|specular", "FbxPropertyEntry", "specular", "FbxSemanticEntry"
+		Entry: "Maya|subsurfaceScale", "FbxPropertyEntry", "subsurface_scale", "FbxSemanticEntry"
+		Entry: "Maya|specularAnisotropy", "FbxPropertyEntry", "specular_anisotropy", "FbxSemanticEntry"
+		Entry: "Maya|diffuseRoughness", "FbxPropertyEntry", "diffuse_roughness", "FbxSemanticEntry"
+		Entry: "Maya|transmissionDispersion", "FbxPropertyEntry", "transmission_dispersion", "FbxSemanticEntry"
+		Entry: "Maya|transmission", "FbxPropertyEntry", "transmission", "FbxSemanticEntry"
+		Entry: "Maya|emissionColor", "FbxPropertyEntry", "emission_color", "FbxSemanticEntry"
+		Entry: "Maya|subsurfaceAnisotropy", "FbxPropertyEntry", "subsurface_anisotropy", "FbxSemanticEntry"
+		Entry: "Maya|subsurface", "FbxPropertyEntry", "subsurface", "FbxSemanticEntry"
+		Entry: "Maya|specularRoughness", "FbxPropertyEntry", "specular_roughness", "FbxSemanticEntry"
+		Entry: "Maya|coatColor", "FbxPropertyEntry", "coat_color", "FbxSemanticEntry"
+		Entry: "Maya|transmissionScatterAnisotropy", "FbxPropertyEntry", "transmission_scatter_anisotropy", "FbxSemanticEntry"
+		Entry: "Maya|coatIOR", "FbxPropertyEntry", "coat_IOR", "FbxSemanticEntry"
+		Entry: "Maya|specularRotation", "FbxPropertyEntry", "specular_rotation", "FbxSemanticEntry"
+		Entry: "Maya|coatAffectRoughness", "FbxPropertyEntry", "coat_affect_roughness", "FbxSemanticEntry"
+		Entry: "Maya|coatRotation", "FbxPropertyEntry", "coat_rotation", "FbxSemanticEntry"
+		Entry: "Maya|coat", "FbxPropertyEntry", "coat", "FbxSemanticEntry"
+		Entry: "Maya|thinWalled", "FbxPropertyEntry", "thin_walled", "FbxSemanticEntry"
+		Entry: "Maya|opacity", "FbxPropertyEntry", "opacity", "FbxSemanticEntry"
+		Entry: "Maya|thinFilmIOR", "FbxPropertyEntry", "thin_film_IOR", "FbxSemanticEntry"
+		Entry: "Maya|normalCamera", "FbxPropertyEntry", "normalCamera", "FbxSemanticEntry"
+		Entry: "Maya|coatAnisotropy", "FbxPropertyEntry", "coat_anisotropy", "FbxSemanticEntry"
+		Entry: "Maya|subsurfaceRadius", "FbxPropertyEntry", "subsurface_radius", "FbxSemanticEntry"
+		Entry: "Maya|subsurfaceColor", "FbxPropertyEntry", "subsurface_color", "FbxSemanticEntry"
+		Entry: "Maya|transmissionScatter", "FbxPropertyEntry", "transmission_scatter", "FbxSemanticEntry"
+	}
+}
+
+; Object connections
+;------------------------------------------------------------------
+
+Connections:  {
+	
+	;Model::MatchCover, Model::RootNode
+	C: "OO",2493168070320,0
+	
+	;Material::MAT_HomeSet_1, Implementation::MAT_HomeSet_1_Implementation
+	C: "OO",2497895203952,2497875917792
+	
+	;BindingTable::root 36, Implementation::MAT_HomeSet_1_Implementation
+	C: "OO",2497560358176,2497875917792
+	
+	;Geometry::, Model::MatchCover
+	C: "OO",2497802009088,2493168070320
+	
+	;Material::MAT_HomeSet_1, Model::MatchCover
+	C: "OO",2497895203952,2493168070320
+}
