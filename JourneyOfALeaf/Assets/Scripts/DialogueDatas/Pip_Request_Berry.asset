@@ -12,17 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a26d45190637f74c8d2a851511855b9, type: 3}
   m_Name: Pip_Request_Berry
   m_EditorClassIdentifier: 
-  voiceClip: {fileID: 0}
+  voiceClip: {fileID: 8300000, guid: 13727c10957b836479a7163fad78f49f, type: 3}
   voicePitch: 1.2
   pitchVariation: 0.1
   charactersPerSecond: 30
   lines:
   - speakerName: Pip
     text: Hi there!
-    emote: 1
+    emote: 4
   - speakerName: Meep
     text: HALLOOO
-    emote: 1
+    emote: 6
   - speakerName: Pip
     text: Could you get me 1 berry?
     emote: 5
