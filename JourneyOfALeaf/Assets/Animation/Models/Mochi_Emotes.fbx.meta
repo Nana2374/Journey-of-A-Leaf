@@ -33,7 +33,7 @@ ModelImporter:
     extraUserProperties: []
     clipAnimations:
     - serializedVersion: 16
-      name: Happy
+      name: M_Happy
       takeName: Take 001
       internalID: 1827226128182048838
       firstFrame: 0
@@ -62,7 +62,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Happy_Loop
+      name: M_Happy_Loop
       takeName: Take 001
       internalID: -998496362607748373
       firstFrame: 15
@@ -91,7 +91,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Think
+      name: M_Think
       takeName: Take 001
       internalID: 3060872287085348379
       firstFrame: 55
@@ -120,7 +120,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Think_Loop
+      name: M_Think_Loop
       takeName: Take 001
       internalID: 6641085478485924818
       firstFrame: 70
@@ -149,7 +149,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Confused
+      name: M_Confused
       takeName: Take 001
       internalID: -5059006814000262888
       firstFrame: 105
@@ -178,7 +178,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Confused_Loop
+      name: M_Confused_Loop
       takeName: Take 001
       internalID: 6234510843852800090
       firstFrame: 120
@@ -207,7 +207,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Shock
+      name: M_Shock
       takeName: Take 001
       internalID: -6788666626592393668
       firstFrame: 155
@@ -236,7 +236,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Shock_Loop
+      name: M_Shock_Loop
       takeName: Take 001
       internalID: 1702301948168947093
       firstFrame: 170
@@ -265,7 +265,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Blush
+      name: M_Blush
       takeName: Take 001
       internalID: 9093586079265926502
       firstFrame: 205
@@ -294,7 +294,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Blush_Loop
+      name: M_Blush_Loop
       takeName: Take 001
       internalID: -4045831500588228705
       firstFrame: 220
@@ -323,7 +323,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Idea
+      name: M_Idea
       takeName: Take 001
       internalID: 7731641710072435382
       firstFrame: 155
@@ -352,7 +352,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Idea_Loop
+      name: M_Idea_Loop
       takeName: Take 001
       internalID: -6577145938085917429
       firstFrame: 170
@@ -381,7 +381,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Sad
+      name: M_Sad
       takeName: Take 001
       internalID: -5912188926831197812
       firstFrame: 205
@@ -410,7 +410,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: Sad_Loop
+      name: M_Sad_Loop
       takeName: Take 001
       internalID: -8608414141577764740
       firstFrame: 220

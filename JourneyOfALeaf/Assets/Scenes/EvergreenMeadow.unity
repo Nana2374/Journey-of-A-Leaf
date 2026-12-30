@@ -12250,7 +12250,7 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 798bee04c70e5bb45a61a87e489648b3, type: 2}
+      objectReference: {fileID: 9100000, guid: 2f98f2d6814a89743b8e06328da0e7b0, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12689,7 +12689,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &709293739
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30071,7 +30071,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1862981503
 MonoBehaviour:
   m_ObjectHideFlags: 0
