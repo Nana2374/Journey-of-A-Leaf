@@ -33,6 +33,8 @@ public class LeafAnimator : MonoBehaviour
 
     void Update()
     {
+        //Debug.Log("IsInWater: " + playerMovement.IsInWater);
+
         UpdateMovement();
         UpdateJump();
         UpdateGlide();
